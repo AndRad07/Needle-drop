@@ -72,7 +72,7 @@
     padding:24px;
     box-shadow:0 20px 50px rgba(58,45,31,.14);
   }
-
+ 
   /* ---- Setup screen ---- */
   .player-row{
     display:flex;
@@ -114,7 +114,7 @@
     margin-top:4px;
   }
   .add-player:hover{border-color:var(--amber); background:rgba(31,111,87,.08);}
-
+ 
   .filters{
     margin-top:22px;
     padding-top:18px;
@@ -174,36 +174,7 @@
     color:var(--ink-soft);
     margin-top:10px;
   }
-
-  .toggle-row{
-    margin-top:22px;
-    padding-top:18px;
-    border-top:1px solid var(--border);
-  }
-  .toggle-label{
-    display:flex;
-    align-items:center;
-    gap:10px;
-    cursor:pointer;
-    font-family:'IBM Plex Mono',monospace;
-    font-size:12.5px;
-    color:var(--ink);
-  }
-  .toggle-label input[type=checkbox]{
-    width:18px;
-    height:18px;
-    accent-color:var(--amber);
-    cursor:pointer;
-    flex-shrink:0;
-  }
-  .toggle-note{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:11px;
-    color:var(--ink-soft);
-    margin-top:8px;
-    line-height:1.5;
-  }
-
+ 
   .btn-primary{
     width:100%;
     background:var(--amber);
@@ -221,7 +192,7 @@
   }
   .btn-primary:disabled{opacity:.4; cursor:not-allowed;}
   .btn-primary:not(:disabled):hover{background:var(--amber-light);}
-
+ 
   .btn-secondary{
     width:100%;
     background:none;
@@ -237,7 +208,7 @@
     margin-top:10px;
   }
   .btn-secondary:hover{border-color:var(--ink);}
-
+ 
   .btn-stop{
     width:100%;
     background:var(--rust);
@@ -254,7 +225,7 @@
     margin-top:10px;
   }
   .btn-stop:hover{ background:#8f3a30; }
-
+ 
   .close-btn{
     position:absolute;
     top:14px;
@@ -274,7 +245,7 @@
     z-index:5;
   }
   .close-btn:hover{ border-color:var(--rust); color:var(--rust); }
-
+ 
   /* ---- Game screen ---- */
   .game-header{
     position:relative;
@@ -284,27 +255,9 @@
     border-radius:18px 18px 0 0;
     border-bottom:1px solid var(--border);
   }
-  .turn-banner{
-    text-align:center;
-    margin-top:20px;
-    margin-bottom:14px;
-  }
-  .turn-label{
-    font-family:'IBM Plex Mono',monospace;
-    font-size:11px;
-    letter-spacing:.18em;
-    text-transform:uppercase;
-    color:var(--ink-soft);
-  }
-  .turn-name{
-    font-family:'Bebas Neue',sans-serif;
-    font-size:38px;
-    color:var(--amber);
-    letter-spacing:.03em;
-  }
-
   .vinyl-wrap{
     display:flex;
+    margin-top:20px;
     justify-content:center;
     align-items:center;
     position:relative;
@@ -354,7 +307,7 @@
   }
   .tonearm.down{ transform:rotate(2deg); }
   .tonearm svg{ width:100%; height:100%; display:block; }
-
+ 
   .status-line{
     text-align:center;
     font-family:'IBM Plex Mono',monospace;
@@ -365,7 +318,7 @@
     min-height:18px;
     margin-bottom:18px;
   }
-
+ 
   .progress-track{
     height:4px;
     background:var(--border);
@@ -379,7 +332,7 @@
     width:0%;
     transition:width .2s linear;
   }
-
+ 
   .reveal{
     background:var(--surface-2);
     border:1px solid var(--border);
@@ -406,62 +359,42 @@
     color:var(--ink-soft);
     margin-top:6px;
   }
-
-  .judge-label{
+ 
+  .award-section{
+    margin-bottom:8px;
+  }
+  .award-block{
+    margin-bottom:16px;
+  }
+  .award-label{
     text-align:center;
     font-family:'IBM Plex Mono',monospace;
-    font-size:11px;
+    font-size:11.5px;
     letter-spacing:.05em;
     color:var(--ink-soft);
-    margin-bottom:10px;
+    margin-bottom:8px;
   }
-  .judge-row{
-    display:flex;
-    gap:8px;
-    margin-bottom:6px;
-  }
-  .judge-btn{
-    flex:1;
-    padding:12px 6px;
-    border-radius:12px;
-    border:none;
-    font-family:'IBM Plex Mono',monospace;
-    font-size:11.5px;
-    letter-spacing:.03em;
-    text-transform:uppercase;
-    cursor:pointer;
-    font-weight:600;
-    line-height:1.3;
-  }
-  .judge-both{ background:var(--teal); color:#fbf5e8; }
-  .judge-both:hover{ background:#3c6357; }
-  .judge-partial{ background:var(--amber); color:var(--amber-text); }
-  .judge-partial:hover{ background:var(--amber-light); }
-  .judge-none{ background:transparent; color:var(--ink-soft); border:1px solid var(--border); }
-  .judge-none:hover{ border-color:var(--rust); color:var(--rust); }
-
-  .steal-picker{
-    margin-bottom:6px;
-  }
-  .steal-grid{
+  .award-label b{ color:var(--ink); }
+  .award-grid{
     display:flex;
     flex-wrap:wrap;
     gap:8px;
     justify-content:center;
   }
-  .steal-chip{
+  .award-chip{
     font-family:'IBM Plex Mono',monospace;
     font-size:12.5px;
-    padding:10px 16px;
+    padding:9px 15px;
     border-radius:999px;
     border:1px solid var(--border);
-    background:var(--surface-2);
-    color:var(--ink);
+    background:transparent;
     cursor:pointer;
     font-weight:600;
   }
-  .steal-chip:hover{ filter:brightness(0.92); background:rgba(0,0,0,.04); }
-
+  .award-chip:hover{ filter:brightness(0.95); }
+  .award-chip.nobody{ border-style:dashed; color:var(--ink-soft); }
+  .award-chip.nobody.selected{ background:var(--ink-soft); border-color:var(--ink-soft); color:var(--surface); border-style:solid; }
+ 
   .scoreboard{
     display:flex;
     flex-wrap:wrap;
@@ -480,7 +413,7 @@
   }
   .score-chip b{ color:var(--amber); }
   .score-chip.active{ border-color:var(--amber); color:var(--ink); }
-
+ 
   .deck-count{
     text-align:center;
     font-family:'IBM Plex Mono',monospace;
@@ -489,9 +422,9 @@
     margin-top:10px;
     letter-spacing:.08em;
   }
-
+ 
   .hidden{ display:none !important; }
-
+ 
   /* ---- End screen ---- */
   .winner{
     text-align:center;
@@ -519,12 +452,12 @@
   <div class="eyebrow">Pass &amp; Play</div>
   <h1 class="title">NEEDLE DROP</h1>
   <div class="subtitle">Guess the song. Guess the artist. Pass the phone.</div>
-
+ 
   <!-- SETUP -->
   <div class="card" id="screen-setup">
     <div id="player-list"></div>
     <button class="add-player" id="btn-add-player" type="button">+ ADD PLAYER</button>
-
+ 
     <div class="filters">
       <div class="filter-label">Year Range</div>
       <div class="year-row">
@@ -532,23 +465,15 @@
         <span class="year-sep">to</span>
         <input type="number" id="year-max" />
       </div>
-
+ 
       <div class="filter-label">Genres</div>
       <div class="genre-grid" id="genre-grid"></div>
       <div class="filter-note" id="filter-note"></div>
     </div>
-
-    <div class="toggle-row">
-      <label class="toggle-label">
-        <input type="checkbox" id="free-for-all">
-        <span>Free for All — anyone can steal the point</span>
-      </label>
-      <div class="toggle-note">Optional, off by default. When on, any player can call out the answer on someone else's turn and get credited.</div>
-    </div>
-
+ 
     <button class="btn-primary" id="btn-start" disabled>Start Game</button>
   </div>
-
+ 
   <!-- GAME -->
   <div class="card hidden" id="screen-game" style="position:relative;">
     <div class="game-header">
@@ -556,12 +481,7 @@
       <div class="scoreboard" id="scoreboard"></div>
       <div class="deck-count" id="deck-count"></div>
     </div>
-
-    <div class="turn-banner">
-      <div class="turn-label">Your Turn</div>
-      <div class="turn-name" id="turn-name">—</div>
-    </div>
-
+ 
     <div class="vinyl-wrap" id="vinyl-wrap" title="Tap to drop the needle">
       <div class="vinyl" id="vinyl">
         <div class="label"></div>
@@ -573,36 +493,35 @@
         </svg>
       </div>
     </div>
-
+ 
     <div class="status-line" id="status-line">Tap to drop the needle</div>
     <div class="progress-track"><div class="progress-fill" id="progress-fill"></div></div>
-
+ 
     <div id="reveal" class="reveal hidden">
       <div class="song" id="reveal-song"></div>
       <div class="artist" id="reveal-artist"></div>
       <div class="year" id="reveal-year"></div>
     </div>
-
+ 
     <button class="btn-primary" id="btn-play">Drop the Needle</button>
     <button class="btn-stop hidden" id="btn-stop-reveal">⏹ Stop &amp; Reveal</button>
     <button class="btn-primary hidden" id="btn-show-answer">Show Answer</button>
     <button class="btn-secondary hidden" id="btn-replay">↻ Replay Clip</button>
-
-    <div class="judge-label hidden" id="judge-label">Score the guess</div>
-    <div id="judge-row" class="judge-row hidden">
-      <button class="judge-btn judge-both" id="btn-both">Got Both<br>+2</button>
-      <button class="judge-btn judge-partial" id="btn-partial">Got One<br>+1</button>
-      <button class="judge-btn judge-none" id="btn-none">Missed Both<br>+0</button>
+ 
+    <div id="award-section" class="award-section hidden">
+      <div class="award-block">
+        <div class="award-label">Who got the <b>Title</b>? (+1)</div>
+        <div class="award-grid" id="award-title-grid"></div>
+      </div>
+      <div class="award-block">
+        <div class="award-label">Who got the <b>Artist</b>? (+1)</div>
+        <div class="award-grid" id="award-artist-grid"></div>
+      </div>
     </div>
-
-    <div id="steal-picker" class="steal-picker hidden">
-      <div class="judge-label">Give the point to</div>
-      <div class="steal-grid" id="steal-grid"></div>
-    </div>
-
-    <button class="btn-secondary hidden" id="btn-next">Next Player</button>
+ 
+    <button class="btn-secondary hidden" id="btn-next">Next Song</button>
   </div>
-
+ 
   <!-- END -->
   <div class="card hidden" id="screen-end">
     <div class="winner">
@@ -613,18 +532,15 @@
     <button class="btn-primary" id="btn-restart">Play Again</button>
   </div>
 </div>
-
+ 
 <audio id="audio"></audio>
-
+ 
 <script>
 // ---------- Curated deck: well-known songs across decades ----------
 // title/artist used as search query; year shown on reveal.
-const GENRES = ["Rock","Pop","R&B","Hip-Hop","Dance","Alternative","Funk/Soul","Polish","Hungarian"];
-
+const GENRES = ["Rock","Pop","R&B","Hip-Hop","Dance","Alternative","Funk/Soul"];
+ 
 const MASTER_DECK = [
-  {title:"Bohemian Rhapsody", artist:"Queen", year:1975, genre:"Rock"},
-  {title:"Billie Jean", artist:"Michael Jackson", year:1982, genre:"Pop"},
-  {title:"Like a Prayer", artist:"Madonna", year:1989, genre:"Pop"},
   {title:"Smells Like Teen Spirit", artist:"Nirvana", year:1991, genre:"Alternative"},
   {title:"I Will Always Love You", artist:"Whitney Houston", year:1992, genre:"R&B"},
   {title:"Wonderwall", artist:"Oasis", year:1995, genre:"Alternative"},
@@ -640,46 +556,26 @@ const MASTER_DECK = [
   {title:"Shape of You", artist:"Ed Sheeran", year:2017, genre:"Pop"},
   {title:"Blinding Lights", artist:"The Weeknd", year:2019, genre:"Dance"},
   {title:"Levitating", artist:"Dua Lipa", year:2020, genre:"Pop"},
-  {title:"Sweet Child O' Mine", artist:"Guns N' Roses", year:1987, genre:"Rock"},
-  {title:"Livin' on a Prayer", artist:"Bon Jovi", year:1986, genre:"Rock"},
-  {title:"Superstition", artist:"Stevie Wonder", year:1972, genre:"Funk/Soul"},
-  {title:"Dancing Queen", artist:"ABBA", year:1976, genre:"Pop"},
   {title:"Billie Eilish Bad Guy", artist:"Billie Eilish", year:2019, genre:"Alternative"},
-  {title:"Africa", artist:"Toto", year:1982, genre:"Rock"},
-  {title:"Don't Stop Believin'", artist:"Journey", year:1981, genre:"Rock"},
   {title:"Crazy in Love", artist:"Beyonce", year:2003, genre:"R&B"},
   {title:"Since U Been Gone", artist:"Kelly Clarkson", year:2004, genre:"Pop"},
   {title:"Party in the U.S.A.", artist:"Miley Cyrus", year:2009, genre:"Pop"},
   {title:"Roar", artist:"Katy Perry", year:2013, genre:"Pop"},
   {title:"Thinking Out Loud", artist:"Ed Sheeran", year:2014, genre:"Pop"},
-
-  // --- Rock ---
-  {title:"Hotel California", artist:"Eagles", year:1976, genre:"Rock"},
-  {title:"Stairway to Heaven", artist:"Led Zeppelin", year:1971, genre:"Rock"},
-  {title:"Sweet Home Alabama", artist:"Lynyrd Skynyrd", year:1974, genre:"Rock"},
-  {title:"Back in Black", artist:"AC/DC", year:1980, genre:"Rock"},
   {title:"Enter Sandman", artist:"Metallica", year:1991, genre:"Rock"},
-  {title:"Smoke on the Water", artist:"Deep Purple", year:1972, genre:"Rock"},
-  {title:"Should I Stay or Should I Go", artist:"The Clash", year:1982, genre:"Rock"},
   {title:"Seven Nation Army", artist:"The White Stripes", year:2003, genre:"Rock"},
   {title:"American Idiot", artist:"Green Day", year:2004, genre:"Rock"},
   {title:"Under the Bridge", artist:"Red Hot Chili Peppers", year:1991, genre:"Rock"},
   {title:"Californication", artist:"Red Hot Chili Peppers", year:1999, genre:"Rock"},
   {title:"Longview", artist:"Green Day", year:1994, genre:"Rock"},
-
-  // --- Alternative ---
   {title:"Creep", artist:"Radiohead", year:1992, genre:"Alternative"},
   {title:"Basket Case", artist:"Green Day", year:1994, genre:"Alternative"},
   {title:"1979", artist:"Smashing Pumpkins", year:1996, genre:"Alternative"},
   {title:"Zombie", artist:"The Cranberries", year:1994, genre:"Alternative"},
-  {title:"Boys Don't Cry", artist:"The Cure", year:1980, genre:"Alternative"},
   {title:"Take Me Out", artist:"Franz Ferdinand", year:2004, genre:"Alternative"},
   {title:"Somebody Told Me", artist:"The Killers", year:2004, genre:"Alternative"},
   {title:"Pumped Up Kicks", artist:"Foster the People", year:2010, genre:"Alternative"},
-  {title:"Take On Me", artist:"a-ha", year:1985, genre:"Alternative"},
   {title:"Just", artist:"Radiohead", year:1995, genre:"Alternative"},
-
-  // --- Pop ---
   {title:"I Want It That Way", artist:"Backstreet Boys", year:1999, genre:"Pop"},
   {title:"...Baby One More Time", artist:"Britney Spears", year:1998, genre:"Pop"},
   {title:"Toxic", artist:"Britney Spears", year:2003, genre:"Pop"},
@@ -698,23 +594,9 @@ const MASTER_DECK = [
   {title:"Viva la Vida", artist:"Coldplay", year:2008, genre:"Pop"},
   {title:"Clocks", artist:"Coldplay", year:2002, genre:"Pop"},
   {title:"Yellow", artist:"Coldplay", year:2000, genre:"Pop"},
-  {title:"Girls Just Want to Have Fun", artist:"Cyndi Lauper", year:1983, genre:"Pop"},
-  {title:"True Colors", artist:"Cyndi Lauper", year:1986, genre:"Pop"},
-  {title:"Faith", artist:"George Michael", year:1987, genre:"Pop"},
-  {title:"Karma Chameleon", artist:"Culture Club", year:1983, genre:"Pop"},
   {title:"Complicated", artist:"Avril Lavigne", year:2002, genre:"Pop"},
   {title:"Torn", artist:"Natalie Imbruglia", year:1997, genre:"Pop"},
-  {title:"Uptown Girl", artist:"Billy Joel", year:1983, genre:"Pop"},
   {title:"Vogue", artist:"Madonna", year:1990, genre:"Pop"},
-  {title:"Material Girl", artist:"Madonna", year:1984, genre:"Pop"},
-  {title:"Like a Virgin", artist:"Madonna", year:1984, genre:"Pop"},
-  {title:"Manic Monday", artist:"The Bangles", year:1986, genre:"Pop"},
-  {title:"Walk Like an Egyptian", artist:"The Bangles", year:1986, genre:"Pop"},
-  {title:"Total Eclipse of the Heart", artist:"Bonnie Tyler", year:1983, genre:"Pop"},
-  {title:"Girls Just Wanna Have Fun", artist:"Cyndi Lauper", year:1983, genre:"Pop"},
-  {title:"I Wanna Dance with Somebody", artist:"Whitney Houston", year:1987, genre:"Pop"},
-  {title:"How Will I Know", artist:"Whitney Houston", year:1985, genre:"Pop"},
-  {title:"Take On the World", artist:"Cher", year:1979, genre:"Pop"},
   {title:"Believe", artist:"Cher", year:1998, genre:"Pop"},
   {title:"Genie in a Bottle", artist:"Christina Aguilera", year:1999, genre:"Pop"},
   {title:"Beautiful", artist:"Christina Aguilera", year:2002, genre:"Pop"},
@@ -724,8 +606,6 @@ const MASTER_DECK = [
   {title:"Everybody (Backstreet's Back)", artist:"Backstreet Boys", year:1997, genre:"Pop"},
   {title:"MMMBop", artist:"Hanson", year:1997, genre:"Pop"},
   {title:"Hot n Cold", artist:"Katy Perry", year:2008, genre:"Pop"},
-
-  // --- R&B ---
   {title:"No Diggity", artist:"Blackstreet", year:1996, genre:"R&B"},
   {title:"Waterfalls", artist:"TLC", year:1995, genre:"R&B"},
   {title:"Say My Name", artist:"Destiny's Child", year:1999, genre:"R&B"},
@@ -754,9 +634,7 @@ const MASTER_DECK = [
   {title:"SexyBack", artist:"Justin Timberlake", year:2006, genre:"R&B"},
   {title:"Adorn (Remix)", artist:"Miguel", year:2012, genre:"R&B"},
   {title:"Best Part", artist:"Daniel Caesar", year:2017, genre:"R&B"},
-
   {title:"Nuthin' but a G Thang", artist:"Dr. Dre", year:1992, genre:"Hip-Hop"},
-  {title:"Fight the Power", artist:"Public Enemy", year:1989, genre:"Hip-Hop"},
   {title:"It Was a Good Day", artist:"Ice Cube", year:1993, genre:"Hip-Hop"},
   {title:"C.R.E.A.M.", artist:"Wu-Tang Clan", year:1993, genre:"Hip-Hop"},
   {title:"Hypnotize", artist:"The Notorious B.I.G.", year:1997, genre:"Hip-Hop"},
@@ -771,9 +649,6 @@ const MASTER_DECK = [
   {title:"Crank That", artist:"Soulja Boy", year:2007, genre:"Hip-Hop"},
   {title:"A Milli", artist:"Lil Wayne", year:2008, genre:"Hip-Hop"},
   {title:"Lollipop", artist:"Lil Wayne", year:2008, genre:"Hip-Hop"},
-  {title:"Alright", artist:"Kendrick Lamar", year:2015, genre:"Hip-Hop"},
-  {title:"DNA.", artist:"Kendrick Lamar", year:2017, genre:"Hip-Hop"},
-  {title:"Money Trees", artist:"Kendrick Lamar", year:2012, genre:"Hip-Hop"},
   {title:"Sunflower", artist:"Post Malone", year:2018, genre:"Hip-Hop"},
   {title:"Rockstar", artist:"Post Malone", year:2017, genre:"Hip-Hop"},
   {title:"In My Feelings", artist:"Drake", year:2018, genre:"Hip-Hop"},
@@ -782,13 +657,7 @@ const MASTER_DECK = [
   {title:"Panda", artist:"Desiigner", year:2016, genre:"Hip-Hop"},
   {title:"Mask Off", artist:"Future", year:2017, genre:"Hip-Hop"},
   {title:"Bodak Yellow", artist:"Cardi B", year:2017, genre:"Hip-Hop"},
-  {title:"WAP", artist:"Cardi B", year:2020, genre:"Hip-Hop"},
-
-  {title:"I Feel Love", artist:"Donna Summer", year:1977, genre:"Dance"},
-  {title:"Last Dance", artist:"Donna Summer", year:1978, genre:"Dance"},
-  {title:"I Will Survive", artist:"Gloria Gaynor", year:1978, genre:"Dance"},
-  {title:"Boogie Wonderland", artist:"Earth, Wind & Fire", year:1979, genre:"Dance"},
-  {title:"Blue Monday", artist:"New Order", year:1983, genre:"Dance"},
+  {title:"WAP", artist:"Cardi B ft. Megan Thee Stallion", year:2020, genre:"Hip-Hop"},
   {title:"Groove Is in the Heart", artist:"Deee-Lite", year:1990, genre:"Dance"},
   {title:"Rhythm Is a Dancer", artist:"Snap!", year:1992, genre:"Dance"},
   {title:"What Is Love", artist:"Haddaway", year:1993, genre:"Dance"},
@@ -812,78 +681,18 @@ const MASTER_DECK = [
   {title:"Where Are Ü Now", artist:"Jack Ü", year:2015, genre:"Dance"},
   {title:"Sweet but Psycho", artist:"Ava Max", year:2018, genre:"Dance"},
   {title:"Physical", artist:"Dua Lipa", year:2020, genre:"Dance"},
-
-  {title:"Good Times", artist:"Chic", year:1979, genre:"Funk/Soul"},
-  {title:"Sir Duke", artist:"Stevie Wonder", year:1977, genre:"Funk/Soul"},
-  {title:"I Wish", artist:"Stevie Wonder", year:1976, genre:"Funk/Soul"},
-  {title:"Signed, Sealed, Delivered", artist:"Stevie Wonder", year:1970, genre:"Funk/Soul"},
-  {title:"Papa Was a Rollin' Stone", artist:"The Temptations", year:1972, genre:"Funk/Soul"},
-  {title:"Ball of Confusion", artist:"The Temptations", year:1970, genre:"Funk/Soul"},
-  {title:"Family Affair", artist:"Sly and the Family Stone", year:1971, genre:"Funk/Soul"},
-  {title:"Thank You (Falettinme Be Mice Elf Agin)", artist:"Sly and the Family Stone", year:1970, genre:"Funk/Soul"},
-  {title:"Superfly", artist:"Curtis Mayfield", year:1972, genre:"Funk/Soul"},
-  {title:"Ain't No Sunshine", artist:"Bill Withers", year:1971, genre:"Funk/Soul"},
-  {title:"Lean on Me", artist:"Bill Withers", year:1972, genre:"Funk/Soul"},
-  {title:"Use Me", artist:"Bill Withers", year:1972, genre:"Funk/Soul"},
-  {title:"Let's Stay Together", artist:"Al Green", year:1971, genre:"Funk/Soul"},
-  {title:"I'm Coming Out", artist:"Diana Ross", year:1980, genre:"Funk/Soul"},
-  {title:"Upside Down", artist:"Diana Ross", year:1980, genre:"Funk/Soul"},
-  {title:"Boogie Oogie Oogie", artist:"A Taste of Honey", year:1978, genre:"Funk/Soul"},
-  {title:"Brick House", artist:"Commodores", year:1977, genre:"Funk/Soul"},
-  {title:"Celebration", artist:"Kool & the Gang", year:1980, genre:"Funk/Soul"},
-  {title:"Get Down on It", artist:"Kool & the Gang", year:1981, genre:"Funk/Soul"},
-
-  // --- Hip-Hop ---
   {title:"Lose Yourself", artist:"Eminem", year:2002, genre:"Hip-Hop"},
   {title:"In Da Club", artist:"50 Cent", year:2003, genre:"Hip-Hop"},
   {title:"Gold Digger", artist:"Kanye West", year:2005, genre:"Hip-Hop"},
-  {title:"Empire State of Mind", artist:"Jay-Z", year:2009, genre:"Hip-Hop"},
+  {title:"Empire State of Mind", artist:"Jay-Z ft. Alicia Keys", year:2009, genre:"Hip-Hop"},
   {title:"Forgot About Dre", artist:"Dr. Dre", year:1999, genre:"Hip-Hop"},
-
-  // --- Dance / Electronic ---
   {title:"One More Time", artist:"Daft Punk", year:2000, genre:"Dance"},
   {title:"Levels", artist:"Avicii", year:2011, genre:"Dance"},
   {title:"Titanium", artist:"David Guetta", year:2011, genre:"Dance"},
-
-  // --- Funk / Soul ---
-  {title:"September", artist:"Earth, Wind & Fire", year:1978, genre:"Funk/Soul"},
-  {title:"ABC", artist:"Jackson 5", year:1970, genre:"Funk/Soul"},
-  {title:"Get Up Offa That Thing", artist:"James Brown", year:1976, genre:"Funk/Soul"},
-  {title:"Higher Ground", artist:"Stevie Wonder", year:1973, genre:"Funk/Soul"},
-  {title:"What's Going On", artist:"Marvin Gaye", year:1971, genre:"Funk/Soul"},
-  {title:"Rock Steady", artist:"Aretha Franklin", year:1971, genre:"Funk/Soul"},
-  {title:"Le Freak", artist:"Chic", year:1978, genre:"Funk/Soul"},
-  {title:"Superstitious", artist:"Europe", year:1988, genre:"Rock"},
   {title:"Livin' la Vida Loca", artist:"Ricky Martin", year:1999, genre:"Rock"},
-  {title:"Renegade", artist:"Styx", year:1978, genre:"Rock"},
-  {title:"More Than a Feeling", artist:"Boston", year:1976, genre:"Rock"},
-  {title:"Barracuda", artist:"Heart", year:1977, genre:"Rock"},
-  {title:"Carry On Wayward Son", artist:"Kansas", year:1976, genre:"Rock"},
-  {title:"Owner of a Lonely Heart", artist:"Yes", year:1983, genre:"Rock"},
-  {title:"Jump", artist:"Van Halen", year:1984, genre:"Rock"},
-  {title:"Panama", artist:"Van Halen", year:1984, genre:"Rock"},
-  {title:"Every Breath You Take", artist:"The Police", year:1983, genre:"Rock"},
-  {title:"Message in a Bottle", artist:"The Police", year:1979, genre:"Rock"},
-  {title:"Free Bird", artist:"Lynyrd Skynyrd", year:1973, genre:"Rock"},
-  {title:"Roxanne", artist:"The Police", year:1978, genre:"Rock"},
-  {title:"You Shook Me All Night Long", artist:"AC/DC", year:1980, genre:"Rock"},
-  {title:"Paranoid", artist:"Black Sabbath", year:1970, genre:"Rock"},
-  {title:"Iron Man", artist:"Black Sabbath", year:1970, genre:"Rock"},
-  {title:"Highway to Hell", artist:"AC/DC", year:1979, genre:"Rock"},
-  {title:"Layla", artist:"Derek and the Dominos", year:1970, genre:"Rock"},
-  {title:"Baba O'Riley", artist:"The Who", year:1971, genre:"Rock"},
-  {title:"Won't Get Fooled Again", artist:"The Who", year:1971, genre:"Rock"},
-  {title:"Radar Love", artist:"Golden Earring", year:1973, genre:"Rock"},
   {title:"Come as You Are", artist:"Nirvana", year:1991, genre:"Rock"},
   {title:"Black Hole Sun", artist:"Soundgarden", year:1994, genre:"Rock"},
-
-  {title:"Just Like Heaven", artist:"The Cure", year:1987, genre:"Alternative"},
-  {title:"Love Will Tear Us Apart", artist:"Joy Division", year:1980, genre:"Alternative"},
-  {title:"Bizarre Love Triangle", artist:"New Order", year:1986, genre:"Alternative"},
-  {title:"How Soon Is Now?", artist:"The Smiths", year:1984, genre:"Alternative"},
-  {title:"This Charming Man", artist:"The Smiths", year:1983, genre:"Alternative"},
   {title:"Enjoy the Silence", artist:"Depeche Mode", year:1990, genre:"Alternative"},
-  {title:"Personal Jesus", artist:"Depeche Mode", year:1989, genre:"Alternative"},
   {title:"Karma Police", artist:"Radiohead", year:1997, genre:"Alternative"},
   {title:"No Surprises", artist:"Radiohead", year:1997, genre:"Alternative"},
   {title:"Losing My Religion", artist:"R.E.M.", year:1991, genre:"Alternative"},
@@ -896,80 +705,8 @@ const MASTER_DECK = [
   {title:"Wonderwall (Live)", artist:"Ryan Adams", year:2004, genre:"Alternative"},
   {title:"Chasing Cars", artist:"Snow Patrol", year:2006, genre:"Alternative"},
   {title:"Yellow Ledbetter", artist:"Pearl Jam", year:1992, genre:"Alternative"},
-
-  // --- Polish ---
-  {title:"Autobiografia", artist:"Perfect", year:1981, genre:"Polish"},
-  {title:"Mniej Niż Zero", artist:"Lady Pank", year:1983, genre:"Polish"},
-  {title:"Boskie Buenos", artist:"Maanam", year:1990, genre:"Polish"},
-  {title:"Kocham Cię, Kochanie Moje", artist:"Bajm", year:1984, genre:"Polish"},
-  {title:"Nie Pytaj O Polskę", artist:"Lady Pank", year:1983, genre:"Polish"},
-  {title:"Dziewczyna Szamana", artist:"Justyna Steczkowska", year:1995, genre:"Polish"},
-  {title:"To Nie Ja", artist:"Edyta Górniak", year:1994, genre:"Polish"},
-  {title:"Testosteron", artist:"Kayah", year:1996, genre:"Polish"},
-  {title:"Prawy Do Lewego", artist:"Kayah i Bregović", year:1999, genre:"Polish"},
-  {title:"Bez Ciebie Nie Ma Mnie", artist:"Ich Troje", year:2000, genre:"Polish"},
-  {title:"Farby", artist:"Feel", year:2004, genre:"Polish"},
-  {title:"Znam Cię Na Pamięć", artist:"Ania Dąbrowska", year:2005, genre:"Polish"},
-  {title:"Włosy", artist:"Natalia Kukulska", year:1997, genre:"Polish"},
-  {title:"Czarny Berecik", artist:"Golec uOrkiestra", year:2001, genre:"Polish"},
-  {title:"Ale Mi Wstyd", artist:"LemON", year:2011, genre:"Polish"},
-  {title:"Varsovie", artist:"Brodka", year:2010, genre:"Polish"},
-  {title:"Pod Wodą", artist:"Dawid Podsiadło", year:2016, genre:"Polish"},
-  {title:"Małe Rzeczy", artist:"Sylwia Grzeszczak", year:2011, genre:"Polish"},
-  {title:"Ale Jazz!", artist:"Sanah", year:2020, genre:"Polish"},
-  {title:"Cool Me Down", artist:"Margaret", year:2013, genre:"Polish"},
-  {title:"Skowronek", artist:"Enej", year:2013, genre:"Polish"},
-  {title:"Za Mną Nie Płacz Ewkaaa", artist:"Zalewski", year:1985, genre:"Polish"},
-
-  // --- Hungarian ---
-  {title:"Pearls in Her Hair", artist:"Omega", year:1971, genre:"Hungarian"},
-  {title:"Ringasd El Magad", artist:"Locomotiv GT", year:1973, genre:"Hungarian"},
-  {title:"Hull A Pelyhes Fehér Hó", artist:"Zorán", year:1976, genre:"Hungarian"},
-  {title:"Nélküled", artist:"Charlie", year:1980, genre:"Hungarian"},
-  {title:"Holnapután", artist:"Neoton Família", year:1979, genre:"Hungarian"},
-  {title:"Kell Még Egy Szó", artist:"Piramis", year:1981, genre:"Hungarian"},
-  {title:"Ez Van", artist:"Bikini", year:1985, genre:"Hungarian"},
-  {title:"Mizu?", artist:"Tankcsapda", year:1999, genre:"Hungarian"},
-  {title:"Boldogtalan Boldogság", artist:"Edda Művek", year:1983, genre:"Hungarian"},
-  {title:"Kedvesem", artist:"ByeAlex", year:2013, genre:"Hungarian"},
-  {title:"Viszlát Nyár", artist:"AWS", year:2018, genre:"Hungarian"},
-  {title:"Álom Volt", artist:"Dorian", year:2005, genre:"Hungarian"},
-  {title:"Válaszút", artist:"Halott Pénz", year:2015, genre:"Hungarian"},
-  {title:"Hello Judit", artist:"Punnany Massif", year:2011, genre:"Hungarian"},
-  {title:"Fény És Árnyék", artist:"Republic", year:1996, genre:"Hungarian"},
-  {title:"Ha Én Rózsa Volnék", artist:"Republic", year:1994, genre:"Hungarian"},
-  {title:"Add Már Uram Az Esőt", artist:"Bagossy Brothers Company", year:2013, genre:"Hungarian"},
-  {title:"Amíg Van Idő", artist:"Follow The Flow", year:2016, genre:"Hungarian"},
-  {title:"Redemption", artist:"Wellhello", year:2015, genre:"Hungarian"},
-  {title:"Ne Törődj Vele", artist:"P. Mobil", year:1980, genre:"Hungarian"},
-  {title:"Pioneer", artist:"Freddie", year:2017, genre:"Hungarian"},
-  {title:"Sose Halunk Meg", artist:"P. Mobil", year:1982, genre:"Hungarian"},
-
-  {title:"Money", artist:"Pink Floyd", year:1973, genre:"Rock"},
-  {title:"Another Brick in the Wall", artist:"Pink Floyd", year:1979, genre:"Rock"},
-  {title:"Comfortably Numb", artist:"Pink Floyd", year:1979, genre:"Rock"},
-  {title:"Time", artist:"Pink Floyd", year:1973, genre:"Rock"},
-  {title:"Dream On", artist:"Aerosmith", year:1973, genre:"Rock"},
-  {title:"Walk This Way", artist:"Aerosmith", year:1975, genre:"Rock"},
-  {title:"Sweet Emotion", artist:"Aerosmith", year:1975, genre:"Rock"},
-  {title:"Crazy Train", artist:"Ozzy Osbourne", year:1980, genre:"Rock"},
-  {title:"Bark at the Moon", artist:"Ozzy Osbourne", year:1983, genre:"Rock"},
-  {title:"Ace of Spades", artist:"Motorhead", year:1980, genre:"Rock"},
-  {title:"Photograph", artist:"Def Leppard", year:1983, genre:"Rock"},
-  {title:"Pour Some Sugar on Me", artist:"Def Leppard", year:1987, genre:"Rock"},
-  {title:"Rock You Like a Hurricane", artist:"Scorpions", year:1984, genre:"Rock"},
   {title:"Wind of Change", artist:"Scorpions", year:1990, genre:"Rock"},
-  {title:"Here I Go Again", artist:"Whitesnake", year:1982, genre:"Rock"},
-  {title:"Is This Love", artist:"Whitesnake", year:1987, genre:"Rock"},
-  {title:"Round and Round", artist:"Ratt", year:1984, genre:"Rock"},
-  {title:"Cum on Feel the Noize", artist:"Quiet Riot", year:1983, genre:"Rock"},
-  {title:"Talk Dirty to Me", artist:"Poison", year:1986, genre:"Rock"},
-  {title:"Every Rose Has Its Thorn", artist:"Poison", year:1988, genre:"Rock"},
   {title:"Nothing Else Matters", artist:"Metallica", year:1991, genre:"Rock"},
-  {title:"One", artist:"Metallica", year:1988, genre:"Rock"},
-  {title:"Master of Puppets", artist:"Metallica", year:1986, genre:"Rock"},
-  {title:"Welcome to the Jungle", artist:"Guns N' Roses", year:1987, genre:"Rock"},
-  {title:"Paradise City", artist:"Guns N' Roses", year:1987, genre:"Rock"},
   {title:"November Rain", artist:"Guns N' Roses", year:1991, genre:"Rock"},
   {title:"Alive", artist:"Pearl Jam", year:1991, genre:"Rock"},
   {title:"Jeremy", artist:"Pearl Jam", year:1992, genre:"Rock"},
@@ -978,89 +715,10 @@ const MASTER_DECK = [
   {title:"Rooster", artist:"Alice in Chains", year:1992, genre:"Rock"},
   {title:"Interstate Love Song", artist:"Stone Temple Pilots", year:1994, genre:"Rock"},
   {title:"Plush", artist:"Stone Temple Pilots", year:1992, genre:"Rock"},
-  {title:"Take It Easy", artist:"Eagles", year:1972, genre:"Rock"},
-  {title:"Life in the Fast Lane", artist:"Eagles", year:1976, genre:"Rock"},
-  {title:"Go Your Own Way", artist:"Fleetwood Mac", year:1977, genre:"Rock"},
-  {title:"Dreams", artist:"Fleetwood Mac", year:1977, genre:"Rock"},
-  {title:"The Chain", artist:"Fleetwood Mac", year:1977, genre:"Rock"},
-  {title:"Don't Stop (Fleetwood Mac)", artist:"Fleetwood Mac", year:1977, genre:"Rock"},
-  {title:"Landslide", artist:"Fleetwood Mac", year:1975, genre:"Rock"},
-  {title:"Werewolves of London", artist:"Warren Zevon", year:1978, genre:"Rock"},
-  {title:"Born to Run", artist:"Bruce Springsteen", year:1975, genre:"Rock"},
-  {title:"Thunder Road", artist:"Bruce Springsteen", year:1975, genre:"Rock"},
-  {title:"Dancing in the Dark", artist:"Bruce Springsteen", year:1984, genre:"Rock"},
-  {title:"Born in the U.S.A.", artist:"Bruce Springsteen", year:1984, genre:"Rock"},
-  {title:"Jack and Diane", artist:"John Mellencamp", year:1982, genre:"Rock"},
-  {title:"Centerfold", artist:"The J. Geils Band", year:1981, genre:"Rock"},
   {title:"Should I Stay (Reprise)", artist:"Julian Casablancas", year:2009, genre:"Rock"},
   {title:"Last Nite", artist:"The Strokes", year:2001, genre:"Rock"},
   {title:"Reptilia", artist:"The Strokes", year:2003, genre:"Rock"},
-
-  {title:"Waterloo", artist:"ABBA", year:1974, genre:"Pop"},
-  {title:"Mamma Mia", artist:"ABBA", year:1975, genre:"Pop"},
-  {title:"Take a Chance on Me", artist:"ABBA", year:1978, genre:"Pop"},
-  {title:"Y.M.C.A.", artist:"Village People", year:1978, genre:"Pop"},
-  {title:"Stayin' Alive", artist:"Bee Gees", year:1977, genre:"Pop"},
-  {title:"Night Fever", artist:"Bee Gees", year:1977, genre:"Pop"},
-  {title:"How Deep Is Your Love", artist:"Bee Gees", year:1977, genre:"Pop"},
-  {title:"Kiss", artist:"Prince", year:1986, genre:"Pop"},
-  {title:"When Doves Cry", artist:"Prince", year:1984, genre:"Pop"},
-  {title:"Purple Rain", artist:"Prince", year:1984, genre:"Pop"},
-  {title:"1999", artist:"Prince", year:1982, genre:"Pop"},
-  {title:"Time After Time", artist:"Cyndi Lauper", year:1984, genre:"Pop"},
-  {title:"The Power of Love", artist:"Huey Lewis and the News", year:1985, genre:"Pop"},
-  {title:"I Wanna Know What Love Is", artist:"Foreigner", year:1984, genre:"Pop"},
-  {title:"Eye of the Tiger", artist:"Survivor", year:1982, genre:"Pop"},
-  {title:"Footloose", artist:"Kenny Loggins", year:1984, genre:"Pop"},
-  {title:"Flashdance... What a Feeling", artist:"Irene Cara", year:1983, genre:"Pop"},
-  {title:"Maniac", artist:"Michael Sembello", year:1983, genre:"Pop"},
-  {title:"Hungry Like the Wolf", artist:"Duran Duran", year:1982, genre:"Pop"},
-  {title:"Girls on Film", artist:"Duran Duran", year:1981, genre:"Pop"},
-  {title:"Rio", artist:"Duran Duran", year:1982, genre:"Pop"},
-  {title:"I Melt with You", artist:"Modern English", year:1982, genre:"Pop"},
-  {title:"Tainted Love", artist:"Soft Cell", year:1981, genre:"Pop"},
-  {title:"Don't You Want Me", artist:"The Human League", year:1981, genre:"Pop"},
-  {title:"West End Girls", artist:"Pet Shop Boys", year:1984, genre:"Pop"},
-  {title:"It's a Sin", artist:"Pet Shop Boys", year:1987, genre:"Pop"},
-  {title:"Never Gonna Give You Up", artist:"Rick Astley", year:1987, genre:"Pop"},
-  {title:"Together Forever", artist:"Rick Astley", year:1988, genre:"Pop"},
-  {title:"Sweet Dreams (Are Made of This)", artist:"Eurythmics", year:1983, genre:"Pop"},
-  {title:"Here Comes the Rain Again", artist:"Eurythmics", year:1984, genre:"Pop"},
-  {title:"Careless Whisper", artist:"George Michael", year:1984, genre:"Pop"},
   {title:"Freedom! '90", artist:"George Michael", year:1990, genre:"Pop"},
-  {title:"I Want to Break Free", artist:"Queen", year:1984, genre:"Pop"},
-  {title:"Radio Ga Ga", artist:"Queen", year:1984, genre:"Pop"},
-  {title:"Somebody to Love", artist:"Queen", year:1976, genre:"Pop"},
-  {title:"Crazy Little Thing Called Love", artist:"Queen", year:1979, genre:"Pop"},
-  {title:"Don't Stop Me Now", artist:"Queen", year:1978, genre:"Pop"},
-  {title:"Under Pressure", artist:"Queen", year:1981, genre:"Pop"},
-  {title:"Let's Dance", artist:"David Bowie", year:1983, genre:"Pop"},
-  {title:"Changes", artist:"David Bowie", year:1971, genre:"Pop"},
-  {title:"Heroes", artist:"David Bowie", year:1977, genre:"Pop"},
-  {title:"Rebel Rebel", artist:"David Bowie", year:1974, genre:"Pop"},
-  {title:"Ashes to Ashes", artist:"David Bowie", year:1980, genre:"Pop"},
-  {title:"Wake Me Up Before You Go-Go", artist:"Wham!", year:1984, genre:"Pop"},
-  {title:"Freedom (Wham!)", artist:"Wham!", year:1984, genre:"Pop"},
-  {title:"Last Christmas", artist:"Wham!", year:1984, genre:"Pop"},
-  {title:"Don't You Forget About Me", artist:"Simple Minds", year:1985, genre:"Pop"},
-  {title:"Take My Breath Away", artist:"Berlin", year:1986, genre:"Pop"},
-  {title:"Kokomo", artist:"The Beach Boys", year:1988, genre:"Pop"},
-
-  {title:"Just My Imagination", artist:"The Temptations", year:1971, genre:"R&B"},
-  {title:"Never Too Much", artist:"Luther Vandross", year:1981, genre:"R&B"},
-  {title:"Sexual Healing", artist:"Marvin Gaye", year:1982, genre:"R&B"},
-  {title:"Let's Get It On", artist:"Marvin Gaye", year:1973, genre:"R&B"},
-  {title:"If You Don't Know Me by Now", artist:"Harold Melvin and the Blue Notes", year:1972, genre:"R&B"},
-  {title:"Love Train", artist:"The O'Jays", year:1972, genre:"R&B"},
-  {title:"Back Stabbers", artist:"The O'Jays", year:1972, genre:"R&B"},
-  {title:"TSOP (The Sound of Philadelphia)", artist:"MFSB", year:1974, genre:"R&B"},
-  {title:"Boogie Nights", artist:"Heatwave", year:1976, genre:"R&B"},
-  {title:"Ain't Nobody", artist:"Chaka Khan", year:1983, genre:"R&B"},
-  {title:"I Feel for You", artist:"Chaka Khan", year:1984, genre:"R&B"},
-  {title:"I'm Every Woman", artist:"Chaka Khan", year:1978, genre:"R&B"},
-  {title:"Freeway of Love", artist:"Aretha Franklin", year:1985, genre:"R&B"},
-  {title:"Saving All My Love for You", artist:"Whitney Houston", year:1985, genre:"R&B"},
-  {title:"Greatest Love of All", artist:"Whitney Houston", year:1985, genre:"R&B"},
   {title:"Nothing Compares 2 U", artist:"Sinead O'Connor", year:1990, genre:"R&B"},
   {title:"Motownphilly", artist:"Boyz II Men", year:1991, genre:"R&B"},
   {title:"Weak", artist:"SWV", year:1993, genre:"R&B"},
@@ -1070,7 +728,7 @@ const MASTER_DECK = [
   {title:"Kiss from a Rose", artist:"Seal", year:1994, genre:"R&B"},
   {title:"Un-Break My Heart", artist:"Toni Braxton", year:1996, genre:"R&B"},
   {title:"Breathe Again", artist:"Toni Braxton", year:1993, genre:"R&B"},
-  {title:"One Sweet Day", artist:"Mariah Carey", year:1995, genre:"R&B"},
+  {title:"One Sweet Day", artist:"Mariah Carey & Boyz II Men", year:1995, genre:"R&B"},
   {title:"Fantasy", artist:"Mariah Carey", year:1995, genre:"R&B"},
   {title:"Always Be My Baby", artist:"Mariah Carey", year:1996, genre:"R&B"},
   {title:"We Belong Together", artist:"Mariah Carey", year:2005, genre:"R&B"},
@@ -1079,21 +737,12 @@ const MASTER_DECK = [
   {title:"I Believe I Can Fly", artist:"R. Kelly", year:1996, genre:"R&B"},
   {title:"No More Drama", artist:"Mary J. Blige", year:2001, genre:"R&B"},
   {title:"Be Without You", artist:"Mary J. Blige", year:2005, genre:"R&B"},
-
-  {title:"The Message", artist:"Grandmaster Flash", year:1982, genre:"Hip-Hop"},
-  {title:"Rapper's Delight", artist:"The Sugarhill Gang", year:1979, genre:"Hip-Hop"},
-  {title:"Walk This Way (Run-D.M.C.)", artist:"Run-D.M.C.", year:1986, genre:"Hip-Hop"},
-  {title:"It's Tricky", artist:"Run-D.M.C.", year:1986, genre:"Hip-Hop"},
-  {title:"Fight for Your Right", artist:"Beastie Boys", year:1986, genre:"Hip-Hop"},
   {title:"Sabotage", artist:"Beastie Boys", year:1994, genre:"Hip-Hop"},
-  {title:"Straight Outta Compton", artist:"N.W.A", year:1988, genre:"Hip-Hop"},
   {title:"Gin and Juice", artist:"Snoop Dogg", year:1993, genre:"Hip-Hop"},
   {title:"Drop It Like It's Hot", artist:"Snoop Dogg", year:2004, genre:"Hip-Hop"},
   {title:"Regulate", artist:"Warren G", year:1994, genre:"Hip-Hop"},
   {title:"Insane in the Brain", artist:"Cypress Hill", year:1993, genre:"Hip-Hop"},
   {title:"Jump Around", artist:"House of Pain", year:1992, genre:"Hip-Hop"},
-  {title:"It Takes Two", artist:"Rob Base and DJ E-Z Rock", year:1988, genre:"Hip-Hop"},
-  {title:"Push It", artist:"Salt-N-Pepa", year:1988, genre:"Hip-Hop"},
   {title:"U Can't Touch This", artist:"MC Hammer", year:1990, genre:"Hip-Hop"},
   {title:"Baby Got Back", artist:"Sir Mix-a-Lot", year:1992, genre:"Hip-Hop"},
   {title:"Ice Ice Baby", artist:"Vanilla Ice", year:1990, genre:"Hip-Hop"},
@@ -1110,7 +759,7 @@ const MASTER_DECK = [
   {title:"The Way I Am", artist:"Eminem", year:2000, genre:"Hip-Hop"},
   {title:"Not Afraid", artist:"Eminem", year:2010, genre:"Hip-Hop"},
   {title:"Till I Collapse", artist:"Eminem", year:2002, genre:"Hip-Hop"},
-  {title:"Otis", artist:"Jay-Z", year:2011, genre:"Hip-Hop"},
+  {title:"Otis", artist:"Jay-Z & Kanye West", year:2011, genre:"Hip-Hop"},
   {title:"Can't Tell Me Nothing", artist:"Kanye West", year:2007, genre:"Hip-Hop"},
   {title:"Stronger", artist:"Kanye West", year:2007, genre:"Hip-Hop"},
   {title:"Heartless", artist:"Kanye West", year:2008, genre:"Hip-Hop"},
@@ -1119,14 +768,6 @@ const MASTER_DECK = [
   {title:"Nice for What", artist:"Drake", year:2018, genre:"Hip-Hop"},
   {title:"goosebumps", artist:"Travis Scott", year:2016, genre:"Hip-Hop"},
   {title:"Antidote", artist:"Travis Scott", year:2015, genre:"Hip-Hop"},
-  {title:"Swimming Pools (Drank)", artist:"Kendrick Lamar", year:2012, genre:"Hip-Hop"},
-  {title:"King Kunta", artist:"Kendrick Lamar", year:2015, genre:"Hip-Hop"},
-  {title:"Not Like Us", artist:"Kendrick Lamar", year:2024, genre:"Hip-Hop"},
-
-  {title:"Funkytown", artist:"Lipps Inc.", year:1980, genre:"Dance"},
-  {title:"Video Killed the Radio Star", artist:"The Buggles", year:1979, genre:"Dance"},
-  {title:"Relax", artist:"Frankie Goes to Hollywood", year:1983, genre:"Dance"},
-  {title:"Together in Electric Dreams", artist:"Giorgio Moroder", year:1984, genre:"Dance"},
   {title:"The Rhythm of the Night", artist:"Corona", year:1993, genre:"Dance"},
   {title:"Better Off Alone", artist:"Alice Deejay", year:1999, genre:"Dance"},
   {title:"Show Me Love", artist:"Robin S", year:1993, genre:"Dance"},
@@ -1152,7 +793,6 @@ const MASTER_DECK = [
   {title:"Strobe", artist:"Deadmau5", year:2009, genre:"Dance"},
   {title:"Where Are U Now", artist:"Jack U", year:2015, genre:"Dance"},
   {title:"Physical (Dua Lipa)", artist:"Dua Lipa", year:2020, genre:"Dance"},
-
   {title:"All the Small Things", artist:"blink-182", year:1999, genre:"Alternative"},
   {title:"What's My Age Again?", artist:"blink-182", year:1999, genre:"Alternative"},
   {title:"The Middle", artist:"Jimmy Eat World", year:2001, genre:"Alternative"},
@@ -1187,156 +827,8 @@ const MASTER_DECK = [
   {title:"Otherside", artist:"Red Hot Chili Peppers", year:1999, genre:"Alternative"},
   {title:"Give It Away", artist:"Red Hot Chili Peppers", year:1991, genre:"Alternative"},
   {title:"Scar Tissue", artist:"Red Hot Chili Peppers", year:1999, genre:"Alternative"},
-
-  {title:"Fire", artist:"Ohio Players", year:1974, genre:"Funk/Soul"},
-  {title:"Love Rollercoaster", artist:"Ohio Players", year:1975, genre:"Funk/Soul"},
-  {title:"Flashlight", artist:"Parliament", year:1978, genre:"Funk/Soul"},
-  {title:"Give Up the Funk (Tear the Roof off the Sucker)", artist:"Parliament", year:1976, genre:"Funk/Soul"},
-  {title:"One Nation Under a Groove", artist:"Funkadelic", year:1978, genre:"Funk/Soul"},
-  {title:"Super Freak", artist:"Rick James", year:1981, genre:"Funk/Soul"},
-  {title:"Give It to Me Baby", artist:"Rick James", year:1981, genre:"Funk/Soul"},
-  {title:"Pick Up the Pieces", artist:"Average White Band", year:1974, genre:"Funk/Soul"},
-  {title:"Jungle Boogie", artist:"Kool and the Gang", year:1973, genre:"Funk/Soul"},
-  {title:"Sophisticated Cissy", artist:"The Meters", year:1970, genre:"Funk/Soul"},
-  {title:"Groove Line", artist:"Heatwave", year:1978, genre:"Funk/Soul"},
-  {title:"Shining Star", artist:"Earth, Wind and Fire", year:1975, genre:"Funk/Soul"},
-  {title:"Let's Groove", artist:"Earth, Wind and Fire", year:1981, genre:"Funk/Soul"},
-  {title:"For the Love of Money", artist:"The O'Jays", year:1973, genre:"Funk/Soul"},
-  {title:"Rock the Boat", artist:"The Hues Corporation", year:1974, genre:"Funk/Soul"},
-  {title:"Car Wash", artist:"Rose Royce", year:1976, genre:"Funk/Soul"},
-  {title:"Living for the City", artist:"Stevie Wonder", year:1973, genre:"Funk/Soul"},
-  {title:"Isn't She Lovely", artist:"Stevie Wonder", year:1976, genre:"Funk/Soul"},
-  {title:"Boogie Shoes", artist:"KC and the Sunshine Band", year:1975, genre:"Funk/Soul"},
-  {title:"That's the Way (I Like It)", artist:"KC and the Sunshine Band", year:1975, genre:"Funk/Soul"},
-  {title:"Get Down Tonight", artist:"KC and the Sunshine Band", year:1975, genre:"Funk/Soul"},
-  {title:"Celebration (Reprise)", artist:"Kool and the Gang", year:1980, genre:"Funk/Soul"},
-
-  {title:"Sen O Victorii", artist:"Budka Suflera", year:1985, genre:"Polish"},
-  {title:"Cień Wielkiej Góry", artist:"Budka Suflera", year:1980, genre:"Polish"},
-  {title:"Jolka Jolka Pamiętasz", artist:"Budka Suflera", year:1978, genre:"Polish"},
-  {title:"Aleja Gwiazd", artist:"Budka Suflera", year:1997, genre:"Polish"},
-  {title:"Anna Maria", artist:"Vox", year:1980, genre:"Polish"},
-  {title:"Kolorowe Jarmarki", artist:"Maryla Rodowicz", year:1977, genre:"Polish"},
-  {title:"Małgośka", artist:"Maryla Rodowicz", year:1978, genre:"Polish"},
-  {title:"Niech Żyje Bal", artist:"Maryla Rodowicz", year:1981, genre:"Polish"},
-  {title:"Sing Sing", artist:"Maryla Rodowicz", year:1974, genre:"Polish"},
-  {title:"Poszłabym Za Tobą", artist:"Anna Jantar", year:1976, genre:"Polish"},
-  {title:"Tyle Słońca W Całym Mieście", artist:"Anna Jantar", year:1979, genre:"Polish"},
-  {title:"Wielka Woda", artist:"Perfect", year:1981, genre:"Polish"},
-  {title:"Chcemy Być Sobą", artist:"Perfect", year:1981, genre:"Polish"},
-  {title:"Niepokonani", artist:"Perfect", year:1994, genre:"Polish"},
-  {title:"Kredyt Zaufania", artist:"Lady Pank", year:1985, genre:"Polish"},
-  {title:"Zamki Na Piasku", artist:"Lady Pank", year:1986, genre:"Polish"},
-  {title:"Śpij Kochanie Śpij", artist:"Lady Pank", year:1988, genre:"Polish"},
-  {title:"Nasze Randez-Vous", artist:"Bajm", year:1985, genre:"Polish"},
-  {title:"Piechotą Do Nieba", artist:"Bajm", year:1990, genre:"Polish"},
-  {title:"Chałupy Welcome To", artist:"Big Cyc", year:1995, genre:"Polish"},
-
-  {title:"Petróleumlámpa", artist:"Omega", year:1973, genre:"Hungarian"},
-  {title:"Trombitás Frédi", artist:"Omega", year:1974, genre:"Hungarian"},
-  {title:"Nem Elég", artist:"Locomotiv GT", year:1976, genre:"Hungarian"},
-  {title:"Ringasd El Magad (Reprise)", artist:"Locomotiv GT", year:1974, genre:"Hungarian"},
-  {title:"Csavard Fel A Szoknyád", artist:"Locomotiv GT", year:1972, genre:"Hungarian"},
-  {title:"Ne Gondolj Rám", artist:"Zorán", year:1978, genre:"Hungarian"},
-  {title:"Fussunk Még", artist:"Zorán", year:1980, genre:"Hungarian"},
-  {title:"Add Ide A Kezed", artist:"Bikini", year:1986, genre:"Hungarian"},
-  {title:"Nem Leszek A Játékszered", artist:"Bikini", year:1989, genre:"Hungarian"},
-  {title:"Beton", artist:"Tankcsapda", year:1997, genre:"Hungarian"},
-  {title:"Amíg A Betevő", artist:"Tankcsapda", year:2001, genre:"Hungarian"},
-  {title:"Boldog Szomorú Dal", artist:"Edda Művek", year:1985, genre:"Hungarian"},
-  {title:"Minden Este", artist:"Edda Művek", year:1987, genre:"Hungarian"},
-  {title:"Sárga Rózsa", artist:"P. Mobil", year:1981, genre:"Hungarian"},
-  {title:"Óvj Meg Engem", artist:"Piramis", year:1983, genre:"Hungarian"},
-  {title:"Szeress Most", artist:"Charlie", year:1982, genre:"Hungarian"},
-  {title:"Elmentem Volna Rég", artist:"Republic", year:1998, genre:"Hungarian"},
-  {title:"Boldogság", artist:"Republic", year:1993, genre:"Hungarian"},
-  {title:"Angyal", artist:"Follow The Flow", year:2018, genre:"Hungarian"},
-  {title:"Blister in the Sun", artist:"Violent Femmes", year:1983, genre:"Alternative"},
-  {title:"Two Tickets to Paradise", artist:"Eddie Money", year:1978, genre:"Rock"},
-  {title:"Black Dog", artist:"Led Zeppelin", year:1971, genre:"Rock"},
-  {title:"Immigrant Song", artist:"Led Zeppelin", year:1970, genre:"Rock"},
-  {title:"Kashmir", artist:"Led Zeppelin", year:1975, genre:"Rock"},
-  {title:"Rock and Roll", artist:"Led Zeppelin", year:1971, genre:"Rock"},
-  {title:"D'yer Mak'er", artist:"Led Zeppelin", year:1973, genre:"Rock"},
-  {title:"Aqualung", artist:"Jethro Tull", year:1971, genre:"Rock"},
-  {title:"Locomotive Breath", artist:"Jethro Tull", year:1971, genre:"Rock"},
-  {title:"25 or 6 to 4", artist:"Chicago", year:1970, genre:"Rock"},
-  {title:"Saturday in the Park", artist:"Chicago", year:1972, genre:"Rock"},
-  {title:"Feeling Stronger Every Day", artist:"Chicago", year:1973, genre:"Rock"},
-  {title:"American Woman", artist:"The Guess Who", year:1970, genre:"Rock"},
-  {title:"China Grove", artist:"The Doobie Brothers", year:1973, genre:"Rock"},
-  {title:"Long Train Runnin'", artist:"The Doobie Brothers", year:1973, genre:"Rock"},
-  {title:"Listen to the Music", artist:"The Doobie Brothers", year:1972, genre:"Rock"},
-  {title:"What a Fool Believes", artist:"The Doobie Brothers", year:1978, genre:"Rock"},
-  {title:"Ramblin' Man", artist:"The Allman Brothers Band", year:1973, genre:"Rock"},
-  {title:"Midnight Rider", artist:"The Allman Brothers Band", year:1970, genre:"Rock"},
-  {title:"Simple Man", artist:"Lynyrd Skynyrd", year:1973, genre:"Rock"},
-  {title:"Tuesday's Gone", artist:"Lynyrd Skynyrd", year:1973, genre:"Rock"},
-  {title:"You Really Got Me", artist:"Van Halen", year:1978, genre:"Rock"},
-  {title:"Runnin' with the Devil", artist:"Van Halen", year:1978, genre:"Rock"},
-  {title:"Ain't Talkin' 'Bout Love", artist:"Van Halen", year:1978, genre:"Rock"},
-  {title:"Hot for Teacher", artist:"Van Halen", year:1984, genre:"Rock"},
-  {title:"Behind Blue Eyes", artist:"The Who", year:1971, genre:"Rock"},
-  {title:"Rockin' in the Free World", artist:"Neil Young", year:1989, genre:"Rock"},
-  {title:"Heart of Gold", artist:"Neil Young", year:1972, genre:"Rock"},
-  {title:"Old Man", artist:"Neil Young", year:1972, genre:"Rock"},
-  {title:"Southern Man", artist:"Neil Young", year:1970, genre:"Rock"},
-  {title:"Sultans of Swing", artist:"Dire Straits", year:1978, genre:"Rock"},
-  {title:"Money for Nothing", artist:"Dire Straits", year:1985, genre:"Rock"},
-  {title:"Walk of Life", artist:"Dire Straits", year:1985, genre:"Rock"},
-  {title:"London Calling", artist:"The Clash", year:1979, genre:"Rock"},
-  {title:"Rock the Casbah", artist:"The Clash", year:1982, genre:"Rock"},
-  {title:"God Save the Queen", artist:"Sex Pistols", year:1977, genre:"Rock"},
-  {title:"Anarchy in the U.K.", artist:"Sex Pistols", year:1976, genre:"Rock"},
-  {title:"Blitzkrieg Bop", artist:"Ramones", year:1976, genre:"Rock"},
-  {title:"I Wanna Be Sedated", artist:"Ramones", year:1978, genre:"Rock"},
-  {title:"Search and Destroy", artist:"Iggy and the Stooges", year:1973, genre:"Rock"},
-  {title:"Lust for Life", artist:"Iggy Pop", year:1977, genre:"Rock"},
-  {title:"The Passenger", artist:"Iggy Pop", year:1977, genre:"Rock"},
-  {title:"Roadhouse Blues", artist:"The Doors", year:1970, genre:"Rock"},
-  {title:"Riders on the Storm", artist:"The Doors", year:1971, genre:"Rock"},
-  {title:"L.A. Woman", artist:"The Doors", year:1971, genre:"Rock"},
-  {title:"Suffragette City", artist:"David Bowie", year:1972, genre:"Rock"},
-  {title:"Who'll Stop the Rain", artist:"Creedence Clearwater Revival", year:1970, genre:"Rock"},
-  {title:"Up Around the Bend", artist:"Creedence Clearwater Revival", year:1970, genre:"Rock"},
-  {title:"Have You Ever Seen the Rain", artist:"Creedence Clearwater Revival", year:1971, genre:"Rock"},
-  {title:"Two Tickets to Paradise (Reprise)", artist:"Eddie Money", year:1978, genre:"Rock"},
-  {title:"Turn the Page", artist:"Bob Seger", year:1973, genre:"Rock"},
-  {title:"Night Moves", artist:"Bob Seger", year:1976, genre:"Rock"},
-  {title:"Old Time Rock and Roll", artist:"Bob Seger", year:1979, genre:"Rock"},
-  {title:"Against the Wind", artist:"Bob Seger", year:1980, genre:"Rock"},
-  {title:"Only the Good Die Young", artist:"Billy Joel", year:1977, genre:"Rock"},
-  {title:"Big Shot", artist:"Billy Joel", year:1979, genre:"Rock"},
-  {title:"You May Be Right", artist:"Billy Joel", year:1980, genre:"Rock"},
-  {title:"It's Still Rock and Roll to Me", artist:"Billy Joel", year:1980, genre:"Rock"},
-  {title:"Piano Man", artist:"Billy Joel", year:1973, genre:"Rock"},
-  {title:"We Didn't Start the Fire", artist:"Billy Joel", year:1989, genre:"Rock"},
-  {title:"Bat Out of Hell", artist:"Meat Loaf", year:1977, genre:"Rock"},
   {title:"I'd Do Anything for Love (But I Won't Do That)", artist:"Meat Loaf", year:1993, genre:"Rock"},
-
-  {title:"Man in the Mirror", artist:"Michael Jackson", year:1988, genre:"Pop"},
-  {title:"Beat It", artist:"Michael Jackson", year:1983, genre:"Pop"},
-  {title:"Thriller", artist:"Michael Jackson", year:1982, genre:"Pop"},
-  {title:"Smooth Criminal", artist:"Michael Jackson", year:1988, genre:"Pop"},
   {title:"Black or White", artist:"Michael Jackson", year:1991, genre:"Pop"},
-  {title:"Rock with You", artist:"Michael Jackson", year:1979, genre:"Pop"},
-  {title:"Don't Stop 'Til You Get Enough", artist:"Michael Jackson", year:1979, genre:"Pop"},
-  {title:"True", artist:"Spandau Ballet", year:1983, genre:"Pop"},
-  {title:"Gold", artist:"Spandau Ballet", year:1983, genre:"Pop"},
-  {title:"Rosanna", artist:"Toto", year:1982, genre:"Pop"},
-  {title:"Hold the Line", artist:"Toto", year:1978, genre:"Pop"},
-  {title:"You're the Inspiration", artist:"Chicago", year:1984, genre:"Pop"},
-  {title:"Hard to Say I'm Sorry", artist:"Chicago", year:1982, genre:"Pop"},
-  {title:"Endless Love", artist:"Diana Ross", year:1981, genre:"Pop"},
-  {title:"Hello", artist:"Lionel Richie", year:1984, genre:"Pop"},
-  {title:"All Night Long (All Night)", artist:"Lionel Richie", year:1983, genre:"Pop"},
-  {title:"Say You, Say Me", artist:"Lionel Richie", year:1985, genre:"Pop"},
-  {title:"Three Times a Lady", artist:"Commodores", year:1978, genre:"Pop"},
-  {title:"Papa Don't Preach", artist:"Madonna", year:1986, genre:"Pop"},
-  {title:"La Isla Bonita", artist:"Madonna", year:1987, genre:"Pop"},
-  {title:"Express Yourself", artist:"Madonna", year:1989, genre:"Pop"},
-  {title:"Into the Groove", artist:"Madonna", year:1985, genre:"Pop"},
-  {title:"Borderline", artist:"Madonna", year:1984, genre:"Pop"},
   {title:"Frozen", artist:"Madonna", year:1998, genre:"Pop"},
   {title:"Music", artist:"Madonna", year:2000, genre:"Pop"},
   {title:"4 Minutes", artist:"Madonna", year:2008, genre:"Pop"},
@@ -1376,7 +868,6 @@ const MASTER_DECK = [
   {title:"Bleeding Love (Reprise)", artist:"Leona Lewis", year:2007, genre:"Pop"},
   {title:"Skyscraper", artist:"Demi Lovato", year:2011, genre:"Pop"},
   {title:"Confident", artist:"Demi Lovato", year:2015, genre:"Pop"},
-
   {title:"Emotions", artist:"Mariah Carey", year:1991, genre:"R&B"},
   {title:"Vision of Love", artist:"Mariah Carey", year:1990, genre:"R&B"},
   {title:"Hero", artist:"Mariah Carey", year:1993, genre:"R&B"},
@@ -1398,7 +889,7 @@ const MASTER_DECK = [
   {title:"What Goes Around... Comes Around", artist:"Justin Timberlake", year:2006, genre:"R&B"},
   {title:"Suit and Tie", artist:"Justin Timberlake", year:2013, genre:"R&B"},
   {title:"Mirrors", artist:"Justin Timberlake", year:2013, genre:"R&B"},
-  {title:"Wild Thoughts", artist:"DJ Khaled", year:2017, genre:"R&B"},
+  {title:"Wild Thoughts", artist:"DJ Khaled ft. Rihanna & Bryson Tiller", year:2017, genre:"R&B"},
   {title:"That's What I Like", artist:"Bruno Mars", year:2017, genre:"R&B"},
   {title:"Finesse", artist:"Bruno Mars", year:2018, genre:"R&B"},
   {title:"Versace on the Floor", artist:"Bruno Mars", year:2016, genre:"R&B"},
@@ -1410,7 +901,6 @@ const MASTER_DECK = [
   {title:"Nights", artist:"Frank Ocean", year:2016, genre:"R&B"},
   {title:"Self Control", artist:"Frank Ocean", year:2016, genre:"R&B"},
   {title:"Ivy", artist:"Frank Ocean", year:2016, genre:"R&B"},
-
   {title:"Lose Control", artist:"Missy Elliott", year:2005, genre:"Hip-Hop"},
   {title:"One Mic", artist:"Nas", year:2001, genre:"Hip-Hop"},
   {title:"If I Ruled the World", artist:"Nas", year:1996, genre:"Hip-Hop"},
@@ -1433,7 +923,7 @@ const MASTER_DECK = [
   {title:"Flashing Lights", artist:"Kanye West", year:2007, genre:"Hip-Hop"},
   {title:"Bound 2", artist:"Kanye West", year:2013, genre:"Hip-Hop"},
   {title:"Black Skinhead", artist:"Kanye West", year:2013, genre:"Hip-Hop"},
-  {title:"No Church in the Wild", artist:"Jay-Z", year:2011, genre:"Hip-Hop"},
+  {title:"No Church in the Wild", artist:"Kanye West & Jay-Z", year:2011, genre:"Hip-Hop"},
   {title:"Fancy", artist:"Iggy Azalea", year:2014, genre:"Hip-Hop"},
   {title:"Black Widow", artist:"Iggy Azalea", year:2014, genre:"Hip-Hop"},
   {title:"Trap Queen", artist:"Fetty Wap", year:2014, genre:"Hip-Hop"},
@@ -1447,10 +937,6 @@ const MASTER_DECK = [
   {title:"Controlla", artist:"Drake", year:2016, genre:"Hip-Hop"},
   {title:"Passionfruit", artist:"Drake", year:2017, genre:"Hip-Hop"},
   {title:"Toosie Slide", artist:"Drake", year:2020, genre:"Hip-Hop"},
-  {title:"Bitch, Don't Kill My Vibe", artist:"Kendrick Lamar", year:2012, genre:"Hip-Hop"},
-  {title:"Backseat Freestyle", artist:"Kendrick Lamar", year:2012, genre:"Hip-Hop"},
-  {title:"LOYALTY.", artist:"Kendrick Lamar", year:2017, genre:"Hip-Hop"},
-  {title:"PRIDE.", artist:"Kendrick Lamar", year:2017, genre:"Hip-Hop"},
   {title:"STARGAZING", artist:"Travis Scott", year:2018, genre:"Hip-Hop"},
   {title:"Yosemite", artist:"Travis Scott", year:2018, genre:"Hip-Hop"},
   {title:"Ransom", artist:"Lil Tecca", year:2019, genre:"Hip-Hop"},
@@ -1460,7 +946,6 @@ const MASTER_DECK = [
   {title:"Truffle Butter", artist:"Nicki Minaj", year:2015, genre:"Hip-Hop"},
   {title:"Super Bass", artist:"Nicki Minaj", year:2011, genre:"Hip-Hop"},
   {title:"Anaconda", artist:"Nicki Minaj", year:2014, genre:"Hip-Hop"},
-
   {title:"Freak Like Me", artist:"Sugababes", year:2002, genre:"Dance"},
   {title:"Groovejet (If This Ain't Love)", artist:"Spiller", year:2000, genre:"Dance"},
   {title:"Murder on the Dancefloor", artist:"Sophie Ellis-Bextor", year:2001, genre:"Dance"},
@@ -1488,7 +973,6 @@ const MASTER_DECK = [
   {title:"Sweet Dreams (La Bouche)", artist:"La Bouche", year:1995, genre:"Dance"},
   {title:"Be My Lover", artist:"La Bouche", year:1995, genre:"Dance"},
   {title:"Sandstorm (Radio Edit)", artist:"Darude", year:2000, genre:"Dance"},
-
   {title:"Paranoid Android", artist:"Radiohead", year:1997, genre:"Alternative"},
   {title:"Idioteque", artist:"Radiohead", year:2000, genre:"Alternative"},
   {title:"There There", artist:"Radiohead", year:2003, genre:"Alternative"},
@@ -1530,133 +1014,16 @@ const MASTER_DECK = [
   {title:"Icky Thump", artist:"The White Stripes", year:2007, genre:"Alternative"},
   {title:"Blue Orchid", artist:"The White Stripes", year:2005, genre:"Alternative"},
   {title:"Take Me Out (Reprise)", artist:"Franz Ferdinand", year:2004, genre:"Alternative"},
-
-  {title:"Master Blaster (Jammin')", artist:"Stevie Wonder", year:1980, genre:"Funk/Soul"},
-  {title:"Do I Do", artist:"Stevie Wonder", year:1982, genre:"Funk/Soul"},
-  {title:"Part-Time Lover", artist:"Stevie Wonder", year:1985, genre:"Funk/Soul"},
-  {title:"You Are the Sunshine of My Life", artist:"Stevie Wonder", year:1973, genre:"Funk/Soul"},
-  {title:"Boogie On Reggae Woman", artist:"Stevie Wonder", year:1974, genre:"Funk/Soul"},
-  {title:"Get on the Good Foot", artist:"James Brown", year:1972, genre:"Funk/Soul"},
-  {title:"Sex Machine", artist:"James Brown", year:1970, genre:"Funk/Soul"},
-  {title:"The Payback", artist:"James Brown", year:1973, genre:"Funk/Soul"},
-  {title:"Super Bad", artist:"James Brown", year:1970, genre:"Funk/Soul"},
-  {title:"Ain't It Funky Now", artist:"James Brown", year:1970, genre:"Funk/Soul"},
-  {title:"War", artist:"Edwin Starr", year:1970, genre:"Funk/Soul"},
-  {title:"Psychedelic Shack", artist:"The Temptations", year:1970, genre:"Funk/Soul"},
-  {title:"Love Won't Let Me Wait", artist:"Major Harris", year:1975, genre:"Funk/Soul"},
-  {title:"Wake Up Everybody", artist:"Harold Melvin and the Blue Notes", year:1975, genre:"Funk/Soul"},
-  {title:"The Love I Lost", artist:"Harold Melvin and the Blue Notes", year:1973, genre:"Funk/Soul"},
-  {title:"Betcha by Golly Wow", artist:"The Stylistics", year:1972, genre:"Funk/Soul"},
-  {title:"You Make Me Feel Brand New", artist:"The Stylistics", year:1974, genre:"Funk/Soul"},
-  {title:"Didn't I (Blow Your Mind This Time)", artist:"The Delfonics", year:1970, genre:"Funk/Soul"},
-  {title:"Then Came You", artist:"Dionne Warwick", year:1974, genre:"Funk/Soul"},
-  {title:"It's a Shame", artist:"The Spinners", year:1970, genre:"Funk/Soul"},
-  {title:"I'll Be Around", artist:"The Spinners", year:1972, genre:"Funk/Soul"},
-  {title:"Could It Be I'm Falling in Love", artist:"The Spinners", year:1972, genre:"Funk/Soul"},
-  {title:"Rubberband Man", artist:"The Spinners", year:1976, genre:"Funk/Soul"},
-  {title:"Genius of Love", artist:"Tom Tom Club", year:1981, genre:"Funk/Soul"},
-  {title:"Word Up!", artist:"Cameo", year:1986, genre:"Funk/Soul"},
-  {title:"Candy", artist:"Cameo", year:1986, genre:"Funk/Soul"},
-  {title:"Atomic Dog", artist:"George Clinton", year:1982, genre:"Funk/Soul"},
-
-  {title:"Nie Zadzieraj Nosa", artist:"Budka Suflera", year:1975, genre:"Polish"},
-  {title:"Czas Jak Rzeka", artist:"Budka Suflera", year:1994, genre:"Polish"},
-  {title:"Największy Ból", artist:"Budka Suflera", year:1999, genre:"Polish"},
-  {title:"Give Me Love", artist:"Vox", year:1981, genre:"Polish"},
-  {title:"Zabiłem Ją Raz Jeszcze", artist:"Vox", year:1982, genre:"Polish"},
-  {title:"Wsiąść Do Pociągu", artist:"Maryla Rodowicz", year:1972, genre:"Polish"},
-  {title:"Niebo Z Moich Stron", artist:"Maryla Rodowicz", year:1997, genre:"Polish"},
-  {title:"Do Zakochania Jeden Krok", artist:"Anna Jantar", year:1978, genre:"Polish"},
-  {title:"Nic Nie Może Wiecznie Trwać", artist:"Anna Jantar", year:1976, genre:"Polish"},
-  {title:"Autobiografia (Reprise)", artist:"Perfect", year:1981, genre:"Polish"},
-  {title:"Nie Płacz Ewka", artist:"Perfect", year:1981, genre:"Polish"},
-  {title:"Kocham Wolność", artist:"Chłopcy z Placu Broni", year:1990, genre:"Polish"},
-  {title:"Śpiewać Każdy Może", artist:"Lady Pank", year:1993, genre:"Polish"},
-  {title:"Kryzysowa Narzeczona", artist:"Lady Pank", year:1983, genre:"Polish"},
-  {title:"Kiedy Byłem Małym Chłopcem", artist:"Bajm", year:1988, genre:"Polish"},
-  {title:"Boskie Buenos (Reprise)", artist:"Maanam", year:1990, genre:"Polish"},
-  {title:"Kocham Cię Kochanie Moje (Reprise)", artist:"Bajm", year:1984, genre:"Polish"},
-  {title:"Żeby Nie Painkiller", artist:"Kult", year:1988, genre:"Polish"},
-  {title:"Arahja", artist:"Kult", year:1988, genre:"Polish"},
-  {title:"Pod Wodą (Reprise)", artist:"Dawid Podsiadło", year:2016, genre:"Polish"},
-  {title:"Trójkąty i Kwadraty", artist:"Dawid Podsiadło", year:2018, genre:"Polish"},
-  {title:"Nieznajomy", artist:"Sanah", year:2021, genre:"Polish"},
-  {title:"Kolejny Ex", artist:"Sanah", year:2020, genre:"Polish"},
-  {title:"Testosteron (Reprise)", artist:"Kayah", year:1996, genre:"Polish"},
-  {title:"Ramię Ramię", artist:"Kayah", year:1997, genre:"Polish"},
-
-  {title:"Élet", artist:"Omega", year:1973, genre:"Hungarian"},
-  {title:"Tízezer Lépés", artist:"Omega", year:1970, genre:"Hungarian"},
-  {title:"A Föld Dala", artist:"Omega", year:1972, genre:"Hungarian"},
-  {title:"Az Ellopott Szerelem", artist:"Locomotiv GT", year:1975, genre:"Hungarian"},
-  {title:"Ringasd El Magad (Version 2)", artist:"Locomotiv GT", year:1973, genre:"Hungarian"},
-  {title:"Bujkálik A Fény", artist:"Zorán", year:1985, genre:"Hungarian"},
-  {title:"Amiket Nem Mondtam El", artist:"Zorán", year:1990, genre:"Hungarian"},
-  {title:"Utoljára", artist:"Bikini", year:1987, genre:"Hungarian"},
-  {title:"Amerika", artist:"Bikini", year:1988, genre:"Hungarian"},
-  {title:"Az Ördög Fattya", artist:"Tankcsapda", year:2003, genre:"Hungarian"},
-  {title:"Az Igazságra Inni Kell", artist:"Tankcsapda", year:2005, genre:"Hungarian"},
-  {title:"Vándorok", artist:"Edda Művek", year:1988, genre:"Hungarian"},
-  {title:"A Vándor", artist:"Edda Művek", year:1990, genre:"Hungarian"},
-  {title:"Rock and Roll Party", artist:"P. Mobil", year:1983, genre:"Hungarian"},
-  {title:"Vadászat", artist:"Piramis", year:1980, genre:"Hungarian"},
-  {title:"Hazafelé", artist:"Charlie", year:1984, genre:"Hungarian"},
-  {title:"Hajnali Vonat", artist:"Republic", year:1990, genre:"Hungarian"},
-  {title:"Hideg Éjszaka", artist:"Republic", year:1995, genre:"Hungarian"},
-  {title:"Csak Egy Éjszaka", artist:"AWS", year:2018, genre:"Hungarian"},
-  {title:"Blue Monday '88", artist:"New Order", year:1988, genre:"Dance"},
-  {title:"True Faith", artist:"New Order", year:1987, genre:"Dance"},
   {title:"World in Motion", artist:"New Order", year:1990, genre:"Dance"},
-  {title:"Pump Up the Jam", artist:"Technotronic", year:1989, genre:"Dance"},
-  {title:"Ride on Time", artist:"Black Box", year:1989, genre:"Dance"},
   {title:"Gonna Make You Sweat (Everybody Dance Now)", artist:"C+C Music Factory", year:1990, genre:"Dance"},
-  {title:"Da Ya Think I'm Sexy?", artist:"Rod Stewart", year:1978, genre:"Dance"},
-  {title:"Le Freak (Club Mix)", artist:"Chic", year:1978, genre:"Dance"},
-  {title:"Supernature", artist:"Cerrone", year:1977, genre:"Dance"},
-  {title:"You Make Me Feel (Mighty Real)", artist:"Sylvester", year:1978, genre:"Dance"},
-  {title:"Ain't No Stoppin' Us Now", artist:"McFadden and Whitehead", year:1979, genre:"Dance"},
-  {title:"Doctorin' the Tardis", artist:"The Timelords", year:1988, genre:"Dance"},
-  {title:"Voodoo Ray", artist:"A Guy Called Gerald", year:1988, genre:"Dance"},
-  {title:"Pacific State", artist:"808 State", year:1989, genre:"Dance"},
   {title:"Café del Mar", artist:"Energy 52", year:1993, genre:"Dance"},
   {title:"For an Angel", artist:"Paul van Dyk", year:1994, genre:"Dance"},
   {title:"Sound of Silence (Disturbed Cover)", artist:"Disturbed", year:2015, genre:"Dance"},
   {title:"Cola", artist:"CamelPhat", year:2017, genre:"Dance"},
   {title:"Losing It", artist:"FISHER", year:2018, genre:"Dance"},
   {title:"Praise You (Reprise)", artist:"Fatboy Slim", year:1998, genre:"Dance"},
-
-  {title:"Ooh Child", artist:"The Five Stairsteps", year:1970, genre:"Funk/Soul"},
-  {title:"If You Leave Me Now", artist:"Chicago", year:1976, genre:"Funk/Soul"},
-  {title:"Hollywood Swinging", artist:"Kool and the Gang", year:1974, genre:"Funk/Soul"},
-  {title:"Too Hot", artist:"Kool and the Gang", year:1979, genre:"Funk/Soul"},
-  {title:"Ladies Night", artist:"Kool and the Gang", year:1979, genre:"Funk/Soul"},
-  {title:"Cutie Pie", artist:"One Way", year:1982, genre:"Funk/Soul"},
-  {title:"You Dropped a Bomb on Me", artist:"The Gap Band", year:1982, genre:"Funk/Soul"},
-  {title:"Early in the Morning", artist:"The Gap Band", year:1982, genre:"Funk/Soul"},
-  {title:"Ain't No Stoppin' Us Now (Reprise)", artist:"McFadden and Whitehead", year:1979, genre:"Funk/Soul"},
-  {title:"Weak in the Presence of Beauty", artist:"Alison Moyet", year:1987, genre:"Funk/Soul"},
   {title:"You've Got the Love", artist:"The Source", year:1991, genre:"Funk/Soul"},
-  {title:"Sweetest Taboo", artist:"Sade", year:1985, genre:"Funk/Soul"},
-  {title:"Smooth Operator", artist:"Sade", year:1984, genre:"Funk/Soul"},
   {title:"No Ordinary Love", artist:"Sade", year:1992, genre:"Funk/Soul"},
-  {title:"Trouble Man", artist:"Marvin Gaye", year:1972, genre:"Funk/Soul"},
-
-  {title:"Ha Elfelejtenélek", artist:"Zorán", year:1993, genre:"Hungarian"},
-  {title:"Csendet Kérek", artist:"Zorán", year:1996, genre:"Hungarian"},
-  {title:"Elhal a Zaj", artist:"Republic", year:1993, genre:"Hungarian"},
-  {title:"Az Utca Túloldalán", artist:"Republic", year:1994, genre:"Hungarian"},
-  {title:"Utolsó Vonat", artist:"Tankcsapda", year:2009, genre:"Hungarian"},
-  {title:"Kényszerleszállás", artist:"Tankcsapda", year:2011, genre:"Hungarian"},
-  {title:"Fekete Fehér Igen Nem", artist:"Omega", year:1975, genre:"Hungarian"},
-  {title:"Régi Csibészek", artist:"Omega", year:1979, genre:"Hungarian"},
-  {title:"Egyszer Élünk", artist:"Bikini", year:1990, genre:"Hungarian"},
-  {title:"Nagyvárosi Ikonok", artist:"Bikini", year:1985, genre:"Hungarian"},
-  {title:"Ordas Idők", artist:"Edda Művek", year:1993, genre:"Hungarian"},
-  {title:"Boldog Karácsonyt", artist:"Edda Művek", year:1994, genre:"Hungarian"},
-  {title:"Add Már Uram Az Esőt (Reprise)", artist:"Bagossy Brothers Company", year:2013, genre:"Hungarian"},
-  {title:"Ébredj", artist:"Halott Pénz", year:2016, genre:"Hungarian"},
-  {title:"Fordulópont", artist:"Halott Pénz", year:2017, genre:"Hungarian"},
-
   {title:"Ex-Factor", artist:"Lauryn Hill", year:1998, genre:"R&B"},
   {title:"Doo Wop (That Thing)", artist:"Lauryn Hill", year:1998, genre:"R&B"},
   {title:"No Guidance", artist:"Chris Brown", year:2019, genre:"R&B"},
@@ -1664,32 +1031,542 @@ const MASTER_DECK = [
   {title:"Kiss Kiss", artist:"Chris Brown", year:2007, genre:"R&B"},
   {title:"Adorn (Reprise)", artist:"Miguel", year:2012, genre:"R&B"},
   {title:"Redbone (Reprise)", artist:"Childish Gambino", year:2016, genre:"R&B"},
+  {title:"Everlong (Reprise)", artist:"Foo Fighters", year:1997, genre:"Rock"},
+  {title:"Learn to Fly (Reprise)", artist:"Foo Fighters", year:1999, genre:"Rock"},
+  {title:"The Sky Is a Neighborhood", artist:"Foo Fighters", year:2017, genre:"Rock"},
+  {title:"Run", artist:"Foo Fighters", year:2017, genre:"Rock"},
+  {title:"Killing in the Name", artist:"Rage Against the Machine", year:1992, genre:"Rock"},
+  {title:"Bulls on Parade", artist:"Rage Against the Machine", year:1996, genre:"Rock"},
+  {title:"Sabotage (Reprise)", artist:"Beastie Boys", year:1994, genre:"Rock"},
+  {title:"How You Remind Me", artist:"Nickelback", year:2001, genre:"Rock"},
+  {title:"Photograph (Nickelback)", artist:"Nickelback", year:2005, genre:"Rock"},
+  {title:"Higher", artist:"Creed", year:1999, genre:"Rock"},
+  {title:"With Arms Wide Open", artist:"Creed", year:1999, genre:"Rock"},
+  {title:"My Sacrifice", artist:"Creed", year:2001, genre:"Rock"},
+  {title:"Kryptonite", artist:"3 Doors Down", year:2000, genre:"Rock"},
+  {title:"Here Without You", artist:"3 Doors Down", year:2002, genre:"Rock"},
+  {title:"I Stand Alone", artist:"Godsmack", year:2002, genre:"Rock"},
+  {title:"Awake", artist:"Godsmack", year:2000, genre:"Rock"},
+  {title:"Down with the Sickness", artist:"Disturbed", year:2000, genre:"Rock"},
+  {title:"Indestructible", artist:"Disturbed", year:2008, genre:"Rock"},
+  {title:"The Sound of Silence (Disturbed)", artist:"Disturbed", year:2015, genre:"Rock"},
+  {title:"Toxicity", artist:"System of a Down", year:2001, genre:"Rock"},
+  {title:"B.Y.O.B.", artist:"System of a Down", year:2005, genre:"Rock"},
+  {title:"Aerials", artist:"System of a Down", year:2001, genre:"Rock"},
+  {title:"Bring Me to Life (Reprise)", artist:"Evanescence", year:2003, genre:"Rock"},
+  {title:"Going Under", artist:"Evanescence", year:2003, genre:"Rock"},
+  {title:"Knights of Cydonia", artist:"Muse", year:2006, genre:"Rock"},
+  {title:"Supermassive Black Hole", artist:"Muse", year:2006, genre:"Rock"},
+  {title:"Hysteria", artist:"Muse", year:2003, genre:"Rock"},
+  {title:"Sex on Fire", artist:"Kings of Leon", year:2008, genre:"Rock"},
+  {title:"Use Somebody", artist:"Kings of Leon", year:2008, genre:"Rock"},
+  {title:"Molly's Chambers", artist:"Kings of Leon", year:2003, genre:"Rock"},
+  {title:"Lonely Boy", artist:"The Black Keys", year:2011, genre:"Rock"},
+  {title:"Tighten Up", artist:"The Black Keys", year:2010, genre:"Rock"},
+  {title:"Fever", artist:"The Black Keys", year:2014, genre:"Rock"},
+  {title:"Stressed Out", artist:"Twenty One Pilots", year:2015, genre:"Rock"},
+  {title:"Heathens", artist:"Twenty One Pilots", year:2016, genre:"Rock"},
+  {title:"Ride", artist:"Twenty One Pilots", year:2015, genre:"Rock"},
+  {title:"Highway Tune", artist:"Greta Van Fleet", year:2017, genre:"Rock"},
+  {title:"Zombie (Reprise)", artist:"The Cranberries", year:1994, genre:"Rock"},
+  {title:"Iris", artist:"Goo Goo Dolls", year:1998, genre:"Rock"},
+  {title:"Slide", artist:"Goo Goo Dolls", year:1998, genre:"Rock"},
+  {title:"Name", artist:"Goo Goo Dolls", year:1995, genre:"Rock"},
+  {title:"Fly Away", artist:"Lenny Kravitz", year:1998, genre:"Rock"},
+  {title:"American Woman (Reprise)", artist:"Lenny Kravitz", year:1999, genre:"Rock"},
+  {title:"When You Were Young", artist:"The Killers", year:2006, genre:"Rock"},
+  {title:"Read My Mind", artist:"The Killers", year:2006, genre:"Rock"},
+  {title:"Boulevard of Broken Dreams (Reprise)", artist:"Green Day", year:2004, genre:"Rock"},
+  {title:"Holiday", artist:"Green Day", year:2004, genre:"Rock"},
+  {title:"21 Guns", artist:"Green Day", year:2009, genre:"Rock"},
+  {title:"Wake Me Up When September Ends", artist:"Green Day", year:2005, genre:"Rock"},
+  {title:"Basket Case (Reprise)", artist:"Green Day", year:1994, genre:"Rock"},
+  {title:"Song 2 (Reprise)", artist:"Blur", year:1997, genre:"Rock"},
+  {title:"Numb (Reprise)", artist:"Linkin Park", year:2003, genre:"Rock"},
+  {title:"Crawling", artist:"Linkin Park", year:2000, genre:"Rock"},
+  {title:"Somewhere I Belong", artist:"Linkin Park", year:2003, genre:"Rock"},
+  {title:"Faint", artist:"Linkin Park", year:2003, genre:"Rock"},
+  {title:"What I've Done", artist:"Linkin Park", year:2007, genre:"Rock"},
+  {title:"Breaking the Habit", artist:"Linkin Park", year:2004, genre:"Rock"},
+  {title:"Bones", artist:"Imagine Dragons", year:2022, genre:"Rock"},
+  {title:"Whatever It Takes", artist:"Imagine Dragons", year:2017, genre:"Rock"},
+  {title:"Enemy", artist:"Imagine Dragons", year:2021, genre:"Rock"},
+  {title:"Uprising (Reprise)", artist:"Muse", year:2009, genre:"Rock"},
+  {title:"Feel Good Inc. (Reprise)", artist:"Gorillaz", year:2005, genre:"Rock"},
+  {title:"Clint Eastwood (Reprise)", artist:"Gorillaz", year:2001, genre:"Rock"},
+  {title:"DARE", artist:"Gorillaz", year:2005, genre:"Rock"},
+  {title:"Do You Believe in Life After Love", artist:"Cher", year:1998, genre:"Rock"},
+  {title:"Are You Gonna Be My Girl (Reprise)", artist:"Jet", year:2003, genre:"Rock"},
+  {title:"Ocean Avenue", artist:"Yellowcard", year:2003, genre:"Rock"},
+  {title:"The Middle (Reprise)", artist:"Jimmy Eat World", year:2001, genre:"Rock"},
+  {title:"Sweetness", artist:"Jimmy Eat World", year:2001, genre:"Rock"},
+  {title:"Face Down", artist:"The Red Jumpsuit Apparatus", year:2006, genre:"Rock"},
+  {title:"Animal I Have Become", artist:"Three Days Grace", year:2006, genre:"Rock"},
+  {title:"I Hate Everything About You", artist:"Three Days Grace", year:2003, genre:"Rock"},
+  {title:"In the End (Reprise)", artist:"Linkin Park", year:2000, genre:"Rock"},
+  {title:"Genie in a Bottle (Reprise)", artist:"Christina Aguilera", year:1999, genre:"Pop"},
+  {title:"Fighter", artist:"Christina Aguilera", year:2003, genre:"Pop"},
+  {title:"Dirrty", artist:"Christina Aguilera", year:2002, genre:"Pop"},
+  {title:"Lady Marmalade", artist:"Christina Aguilera, Lil' Kim, Mya and Pink", year:2001, genre:"Pop"},
+  {title:"Get the Party Started", artist:"Pink", year:2001, genre:"Pop"},
+  {title:"So What", artist:"Pink", year:2008, genre:"Pop"},
+  {title:"Just Give Me a Reason", artist:"Pink ft. Nate Ruess", year:2012, genre:"Pop"},
+  {title:"Raise Your Glass", artist:"Pink", year:2010, genre:"Pop"},
+  {title:"...Baby One More Time (Reprise)", artist:"Britney Spears", year:1998, genre:"Pop"},
+  {title:"Toxic (Reprise)", artist:"Britney Spears", year:2003, genre:"Pop"},
+  {title:"Womanizer", artist:"Britney Spears", year:2008, genre:"Pop"},
+  {title:"Circus", artist:"Britney Spears", year:2008, genre:"Pop"},
+  {title:"Gimme More", artist:"Britney Spears", year:2007, genre:"Pop"},
+  {title:"Bye Bye Bye (Reprise)", artist:"NSYNC", year:2000, genre:"Pop"},
+  {title:"I Want It That Way (Reprise)", artist:"Backstreet Boys", year:1999, genre:"Pop"},
+  {title:"Larger than Life", artist:"Backstreet Boys", year:1999, genre:"Pop"},
+  {title:"Genie", artist:"NSYNC", year:1999, genre:"Pop"},
+  {title:"It's Gonna Be Me", artist:"NSYNC", year:2000, genre:"Pop"},
+  {title:"Torn (Reprise)", artist:"Natalie Imbruglia", year:1997, genre:"Pop"},
+  {title:"Complicated (Reprise)", artist:"Avril Lavigne", year:2002, genre:"Pop"},
+  {title:"I'm with You", artist:"Avril Lavigne", year:2002, genre:"Pop"},
+  {title:"Beautiful (Reprise)", artist:"Christina Aguilera", year:2002, genre:"Pop"},
+  {title:"White Flag (Reprise)", artist:"Dido", year:2003, genre:"Pop"},
+  {title:"Clocks (Reprise)", artist:"Coldplay", year:2002, genre:"Pop"},
+  {title:"Fix You", artist:"Coldplay", year:2005, genre:"Pop"},
+  {title:"Speed of Sound", artist:"Coldplay", year:2005, genre:"Pop"},
+  {title:"Paradise", artist:"Coldplay", year:2011, genre:"Pop"},
+  {title:"A Sky Full of Stars", artist:"Coldplay", year:2014, genre:"Pop"},
+  {title:"Hymn for the Weekend", artist:"Coldplay", year:2016, genre:"Pop"},
+  {title:"Adventure of a Lifetime", artist:"Coldplay", year:2015, genre:"Pop"},
+  {title:"Viva la Vida (Reprise)", artist:"Coldplay", year:2008, genre:"Pop"},
+  {title:"Chasing Pavements", artist:"Adele", year:2008, genre:"Pop"},
+  {title:"Set Fire to the Rain", artist:"Adele", year:2011, genre:"Pop"},
+  {title:"When We Were Young", artist:"Adele", year:2015, genre:"Pop"},
+  {title:"Easy on Me", artist:"Adele", year:2021, genre:"Pop"},
+  {title:"Rolling in the Deep (Reprise)", artist:"Adele", year:2010, genre:"Pop"},
+  {title:"Skinny Love", artist:"Bon Iver", year:2007, genre:"Pop"},
+  {title:"Budapest", artist:"George Ezra", year:2014, genre:"Pop"},
+  {title:"Shotgun", artist:"George Ezra", year:2018, genre:"Pop"},
+  {title:"Someone You Loved", artist:"Lewis Capaldi", year:2018, genre:"Pop"},
+  {title:"Before You Go", artist:"Lewis Capaldi", year:2019, genre:"Pop"},
+  {title:"Levitating (Reprise)", artist:"Dua Lipa", year:2020, genre:"Pop"},
+  {title:"Break My Heart", artist:"Dua Lipa", year:2020, genre:"Pop"},
+  {title:"IDGAF", artist:"Dua Lipa", year:2018, genre:"Pop"},
+  {title:"Havana", artist:"Camila Cabello ft. Young Thug", year:2017, genre:"Pop"},
+  {title:"Senorita (Reprise)", artist:"Shawn Mendes and Camila Cabello", year:2019, genre:"Pop"},
+  {title:"There's Nothing Holdin' Me Back", artist:"Shawn Mendes", year:2017, genre:"Pop"},
+  {title:"Treat You Better", artist:"Shawn Mendes", year:2016, genre:"Pop"},
+  {title:"Lover", artist:"Taylor Swift", year:2019, genre:"Pop"},
+  {title:"You Belong with Me", artist:"Taylor Swift", year:2008, genre:"Pop"},
+  {title:"22", artist:"Taylor Swift", year:2012, genre:"Pop"},
+  {title:"Style", artist:"Taylor Swift", year:2014, genre:"Pop"},
+  {title:"Delicate", artist:"Taylor Swift", year:2017, genre:"Pop"},
+  {title:"Anti-Hero (Reprise)", artist:"Taylor Swift", year:2022, genre:"Pop"},
+  {title:"Karma", artist:"Taylor Swift", year:2022, genre:"Pop"},
+  {title:"Watermelon Sugar (Reprise)", artist:"Harry Styles", year:2019, genre:"Pop"},
+  {title:"Adore You", artist:"Harry Styles", year:2019, genre:"Pop"},
+  {title:"Sign of the Times", artist:"Harry Styles", year:2017, genre:"Pop"},
+  {title:"Late Night Talking", artist:"Harry Styles", year:2022, genre:"Pop"},
+  {title:"Vampire", artist:"Olivia Rodrigo", year:2023, genre:"Pop"},
+  {title:"Deja Vu", artist:"Olivia Rodrigo", year:2021, genre:"Pop"},
+  {title:"Espresso", artist:"Sabrina Carpenter", year:2024, genre:"Pop"},
+  {title:"Please Please Please", artist:"Sabrina Carpenter", year:2024, genre:"Pop"},
+  {title:"Cruel Summer (Reprise)", artist:"Taylor Swift", year:2019, genre:"Pop"},
+  {title:"Flowers (Reprise)", artist:"Miley Cyrus", year:2023, genre:"Pop"},
+  {title:"Cold Heart", artist:"Elton John and Dua Lipa", year:2021, genre:"Pop"},
+  {title:"Faded (Reprise)", artist:"Alan Walker", year:2015, genre:"Pop"},
+  {title:"Location (Reprise)", artist:"Khalid", year:2016, genre:"Pop"},
+  {title:"Talking to the Moon", artist:"Bruno Mars", year:2010, genre:"Pop"},
+  {title:"Grenade", artist:"Bruno Mars", year:2010, genre:"Pop"},
+  {title:"The Lazy Song", artist:"Bruno Mars", year:2010, genre:"Pop"},
+  {title:"Locked Out of Heaven", artist:"Bruno Mars", year:2012, genre:"Pop"},
+  {title:"When I Was Your Man", artist:"Bruno Mars", year:2012, genre:"Pop"},
+  {title:"Leave the Door Open", artist:"Bruno Mars and Anderson .Paak", year:2021, genre:"Pop"},
+  {title:"Die with a Smile", artist:"Lady Gaga and Bruno Mars", year:2024, genre:"Pop"},
+  {title:"Shallow", artist:"Lady Gaga and Bradley Cooper", year:2018, genre:"Pop"},
+  {title:"Million Reasons", artist:"Lady Gaga", year:2016, genre:"Pop"},
+  {title:"Rain on Me", artist:"Lady Gaga and Ariana Grande", year:2020, genre:"Pop"},
+  {title:"7 rings", artist:"Ariana Grande", year:2019, genre:"Pop"},
+  {title:"thank u, next", artist:"Ariana Grande", year:2018, genre:"Pop"},
+  {title:"Problem", artist:"Ariana Grande ft. Iggy Azalea", year:2014, genre:"Pop"},
+  {title:"No Tears Left to Cry", artist:"Ariana Grande", year:2018, genre:"Pop"},
+  {title:"positions", artist:"Ariana Grande", year:2020, genre:"Pop"},
+  {title:"Peaches (Reprise)", artist:"Justin Bieber ft. Daniel Caesar and Giveon", year:2021, genre:"Pop"},
+  {title:"No Diggity (Reprise)", artist:"Blackstreet ft. Dr. Dre", year:1996, genre:"R&B"},
+  {title:"This Is How We Do It", artist:"Montell Jordan", year:1995, genre:"R&B"},
+  {title:"I'll Make Love to You (Reprise)", artist:"Boyz II Men", year:1994, genre:"R&B"},
+  {title:"On Bended Knee", artist:"Boyz II Men", year:1994, genre:"R&B"},
+  {title:"Water Runs Dry", artist:"Boyz II Men", year:1995, genre:"R&B"},
+  {title:"Un-Break My Heart (Reprise)", artist:"Toni Braxton", year:1996, genre:"R&B"},
+  {title:"You're Makin' Me High", artist:"Toni Braxton", year:1996, genre:"R&B"},
+  {title:"Nobody's Supposed to Be Here", artist:"Deborah Cox", year:1998, genre:"R&B"},
+  {title:"Sweet Lady", artist:"Tyrese", year:1998, genre:"R&B"},
+  {title:"Ghetto Superstar", artist:"Pras ft. Ol' Dirty Bastard and Mya", year:1998, genre:"R&B"},
+  {title:"My Boo", artist:"Usher and Alicia Keys", year:2004, genre:"R&B"},
+  {title:"Confessions Part II", artist:"Usher", year:2004, genre:"R&B"},
+  {title:"Yeah!", artist:"Usher ft. Lil Jon and Ludacris", year:2004, genre:"R&B"},
+  {title:"U Got It Bad", artist:"Usher", year:2001, genre:"R&B"},
+  {title:"Nuthin' but a G Thang (Reprise)", artist:"Dr. Dre ft. Snoop Dogg", year:1992, genre:"Hip-Hop"},
+  {title:"Still D.R.E.", artist:"Dr. Dre ft. Snoop Dogg", year:1999, genre:"Hip-Hop"},
+  {title:"The Next Episode", artist:"Dr. Dre ft. Snoop Dogg", year:1999, genre:"Hip-Hop"},
+  {title:"Forgot About Dre (Reprise)", artist:"Dr. Dre ft. Eminem", year:1999, genre:"Hip-Hop"},
+  {title:"What's My Name", artist:"Snoop Dogg", year:1993, genre:"Hip-Hop"},
+  {title:"Young, Wild and Free", artist:"Snoop Dogg and Wiz Khalifa", year:2011, genre:"Hip-Hop"},
+  {title:"Californication (Reprise)", artist:"Red Hot Chili Peppers", year:1999, genre:"Hip-Hop"},
+  {title:"California Love (Reprise)", artist:"2Pac ft. Dr. Dre and Roger Troutman", year:1995, genre:"Hip-Hop"},
+  {title:"Hit 'Em Up", artist:"2Pac", year:1996, genre:"Hip-Hop"},
+  {title:"How Do U Want It", artist:"2Pac ft. K-Ci and JoJo", year:1996, genre:"Hip-Hop"},
+  {title:"I'll Be Missing You", artist:"Puff Daddy and Faith Evans", year:1997, genre:"Hip-Hop"},
+  {title:"Mo Money Mo Problems", artist:"The Notorious B.I.G. ft. Puff Daddy and Mase", year:1997, genre:"Hip-Hop"},
+  {title:"Can't Nobody Hold Me Down", artist:"Puff Daddy ft. Mase", year:1997, genre:"Hip-Hop"},
+  {title:"It's All About the Benjamins", artist:"Puff Daddy ft. The Lox, Lil' Kim and The Notorious B.I.G.", year:1997, genre:"Hip-Hop"},
+  {title:"Simon Says", artist:"Pharoahe Monch", year:1999, genre:"Hip-Hop"},
+  {title:"Doo Wop (That Thing) (Reprise)", artist:"Lauryn Hill", year:1998, genre:"Hip-Hop"},
+  {title:"Ready or Not", artist:"Fugees", year:1996, genre:"Hip-Hop"},
+  {title:"Vibe", artist:"Fugees", year:1996, genre:"Hip-Hop"},
+  {title:"Bring the Pain", artist:"Method Man", year:1994, genre:"Hip-Hop"},
+  {title:"Method Man", artist:"Method Man ft. Mary J. Blige", year:1995, genre:"Hip-Hop"},
+  {title:"Triumph", artist:"Wu-Tang Clan", year:1997, genre:"Hip-Hop"},
+  {title:"Protect Ya Neck", artist:"Wu-Tang Clan", year:1993, genre:"Hip-Hop"},
+  {title:"Regulate (Reprise)", artist:"Warren G ft. Nate Dogg", year:1994, genre:"Hip-Hop"},
+  {title:"Represent", artist:"Nas", year:1994, genre:"Hip-Hop"},
+  {title:"The World Is Yours", artist:"Nas", year:1994, genre:"Hip-Hop"},
+  {title:"Made You Look", artist:"Nas", year:2002, genre:"Hip-Hop"},
+  {title:"Big Poppa (Reprise)", artist:"The Notorious B.I.G.", year:1994, genre:"Hip-Hop"},
+  {title:"One More Chance", artist:"The Notorious B.I.G.", year:1995, genre:"Hip-Hop"},
+  {title:"Gimme the Loot", artist:"The Notorious B.I.G.", year:1994, genre:"Hip-Hop"},
+  {title:"Ms. Fat Booty", artist:"Mos Def", year:1999, genre:"Hip-Hop"},
+  {title:"Definition", artist:"Mos Def and Talib Kweli", year:1998, genre:"Hip-Hop"},
+  {title:"Get By", artist:"Talib Kweli", year:2002, genre:"Hip-Hop"},
+  {title:"Girls, Girls, Girls", artist:"Jay-Z", year:2001, genre:"Hip-Hop"},
+  {title:"Dead Presidents II", artist:"Jay-Z", year:1996, genre:"Hip-Hop"},
+  {title:"Numb / Encore", artist:"Jay-Z and Linkin Park", year:2004, genre:"Hip-Hop"},
+  {title:"On to the Next One", artist:"Jay-Z ft. Swizz Beatz", year:2010, genre:"Hip-Hop"},
+  {title:"Diamonds from Sierra Leone", artist:"Kanye West", year:2005, genre:"Hip-Hop"},
+  {title:"Through the Wire", artist:"Kanye West", year:2003, genre:"Hip-Hop"},
+  {title:"Touch the Sky", artist:"Kanye West ft. Lupe Fiasco", year:2005, genre:"Hip-Hop"},
+  {title:"Good Life", artist:"Kanye West ft. T-Pain", year:2007, genre:"Hip-Hop"},
+  {title:"Love Lockdown", artist:"Kanye West", year:2008, genre:"Hip-Hop"},
+  {title:"Monster", artist:"Kanye West ft. Rick Ross, Jay-Z, Nicki Minaj and Bon Iver", year:2010, genre:"Hip-Hop"},
+  {title:"Gold Digger (Reprise)", artist:"Kanye West ft. Jamie Foxx", year:2005, genre:"Hip-Hop"},
+  {title:"N.Y. State of Mind (Reprise)", artist:"Nas", year:1994, genre:"Hip-Hop"},
+  {title:"Whatever You Like", artist:"T.I.", year:2008, genre:"Hip-Hop"},
+  {title:"Live Your Life", artist:"T.I. ft. Rihanna", year:2008, genre:"Hip-Hop"},
+  {title:"Bring 'Em Out", artist:"T.I.", year:2004, genre:"Hip-Hop"},
+  {title:"Swagga Like Us", artist:"Jay-Z, T.I., Kanye West and Lil Wayne", year:2008, genre:"Hip-Hop"},
+  {title:"Lollipop (Reprise)", artist:"Lil Wayne", year:2008, genre:"Hip-Hop"},
+  {title:"Got Money", artist:"Lil Wayne ft. T-Pain", year:2008, genre:"Hip-Hop"},
+  {title:"How to Love", artist:"Lil Wayne", year:2011, genre:"Hip-Hop"},
+  {title:"Forever", artist:"Drake, Kanye West, Lil Wayne and Eminem", year:2009, genre:"Hip-Hop"},
+  {title:"Best I Ever Had", artist:"Drake", year:2009, genre:"Hip-Hop"},
+  {title:"Headlines", artist:"Drake", year:2011, genre:"Hip-Hop"},
+  {title:"HYFR", artist:"Drake ft. Lil Wayne", year:2011, genre:"Hip-Hop"},
+  {title:"Started From the Bottom (Reprise)", artist:"Drake", year:2013, genre:"Hip-Hop"},
+  {title:"Energy", artist:"Drake", year:2015, genre:"Hip-Hop"},
+  {title:"Gyalchester", artist:"Drake", year:2017, genre:"Hip-Hop"},
+  {title:"Nonstop", artist:"Drake", year:2018, genre:"Hip-Hop"},
+  {title:"God's Plan (Reprise)", artist:"Drake", year:2018, genre:"Hip-Hop"},
+  {title:"Life Is Good (Reprise)", artist:"Future ft. Drake", year:2020, genre:"Hip-Hop"},
+  {title:"Mask Off (Reprise)", artist:"Future", year:2017, genre:"Hip-Hop"},
+  {title:"Jumpman (Reprise)", artist:"Drake and Future", year:2015, genre:"Hip-Hop"},
+  {title:"Bad and Boujee", artist:"Migos ft. Lil Uzi Vert", year:2016, genre:"Hip-Hop"},
+  {title:"Walk It Talk It", artist:"Migos ft. Drake", year:2018, genre:"Hip-Hop"},
+  {title:"MotorSport", artist:"Migos, Nicki Minaj and Cardi B", year:2017, genre:"Hip-Hop"},
+  {title:"Girls Like You", artist:"Maroon 5 ft. Cardi B", year:2018, genre:"Hip-Hop"},
+  {title:"I Like It", artist:"Cardi B, Bad Bunny and J Balvin", year:2018, genre:"Hip-Hop"},
+  {title:"Up", artist:"Cardi B", year:2021, genre:"Hip-Hop"},
+  {title:"Savage", artist:"Megan Thee Stallion", year:2020, genre:"Hip-Hop"},
+  {title:"Body", artist:"Megan Thee Stallion", year:2020, genre:"Hip-Hop"},
+  {title:"Hot Girl Summer", artist:"Megan Thee Stallion ft. Nicki Minaj and Ty Dolla Sign", year:2019, genre:"Hip-Hop"},
+  {title:"Envy Me", artist:"Calboy", year:2018, genre:"Hip-Hop"},
+  {title:"Life Goes On", artist:"Lil Baby", year:2020, genre:"Hip-Hop"},
+  {title:"Woah", artist:"Lil Baby", year:2019, genre:"Hip-Hop"},
+  {title:"The London", artist:"Young Thug ft. J. Cole and Travis Scott", year:2019, genre:"Hip-Hop"},
+  {title:"Show Me Love (Reprise)", artist:"Robin S", year:1993, genre:"Dance"},
+  {title:"Music (Reprise)", artist:"Madonna", year:2000, genre:"Dance"},
+  {title:"Ray of Light", artist:"Madonna", year:1998, genre:"Dance"},
+  {title:"Hung Up", artist:"Madonna", year:2005, genre:"Dance"},
+  {title:"4 Minutes (Reprise)", artist:"Madonna ft. Justin Timberlake", year:2008, genre:"Dance"},
+  {title:"Rhythm of the Night (Reprise)", artist:"Corona", year:1993, genre:"Dance"},
+  {title:"What Is Love (Reprise)", artist:"Haddaway", year:1993, genre:"Dance"},
+  {title:"Freed from Desire", artist:"Gala", year:1996, genre:"Dance"},
+  {title:"Ritmo de la Noche", artist:"Mystic", year:1994, genre:"Dance"},
+  {title:"Cotton Eye Joe", artist:"Rednex", year:1994, genre:"Dance"},
+  {title:"Blue (Da Ba Dee) (Reprise)", artist:"Eiffel 65", year:1999, genre:"Dance"},
+  {title:"Music Sounds Better with You (Reprise)", artist:"Stardust", year:1998, genre:"Dance"},
+  {title:"One More Time (Reprise)", artist:"Daft Punk", year:2000, genre:"Dance"},
+  {title:"Digital Love", artist:"Daft Punk", year:2001, genre:"Dance"},
+  {title:"Aerodynamic", artist:"Daft Punk", year:2001, genre:"Dance"},
+  {title:"Robot Rock", artist:"Daft Punk", year:2005, genre:"Dance"},
+  {title:"Get Lucky (Reprise)", artist:"Daft Punk ft. Pharrell Williams", year:2013, genre:"Dance"},
+  {title:"Instant Crush", artist:"Daft Punk ft. Julian Casablancas", year:2013, genre:"Dance"},
+  {title:"One (Your Name) (Reprise)", artist:"Swedish House Mafia", year:2010, genre:"Dance"},
+  {title:"Miami 2 Ibiza", artist:"Swedish House Mafia vs. Tinie Tempah", year:2010, genre:"Dance"},
+  {title:"Save the World", artist:"Swedish House Mafia", year:2011, genre:"Dance"},
+  {title:"Levels (Reprise)", artist:"Avicii", year:2011, genre:"Dance"},
+  {title:"Wake Me Up (Reprise)", artist:"Avicii", year:2013, genre:"Dance"},
+  {title:"Hey Brother (Reprise)", artist:"Avicii", year:2013, genre:"Dance"},
+  {title:"The Nights", artist:"Avicii", year:2014, genre:"Dance"},
+  {title:"SOS (Avicii)", artist:"Avicii ft. Aloe Blacc", year:2019, genre:"Dance"},
+  {title:"Animals (Reprise)", artist:"Martin Garrix", year:2013, genre:"Dance"},
+  {title:"In the Name of Love", artist:"Martin Garrix ft. Bebe Rexha", year:2016, genre:"Dance"},
+  {title:"Scared to Be Lonely", artist:"Martin Garrix ft. Dua Lipa", year:2017, genre:"Dance"},
+  {title:"Titanium (Reprise)", artist:"David Guetta ft. Sia", year:2011, genre:"Dance"},
+  {title:"Where Them Girls At", artist:"David Guetta ft. Nicki Minaj and Flo Rida", year:2011, genre:"Dance"},
+  {title:"Sexy Bitch", artist:"David Guetta ft. Akon", year:2009, genre:"Dance"},
+  {title:"Turn Me On", artist:"David Guetta ft. Nicki Minaj", year:2011, genre:"Dance"},
+  {title:"Play Hard", artist:"David Guetta ft. Ne-Yo and Akon", year:2012, genre:"Dance"},
+  {title:"Lean On (Reprise)", artist:"Major Lazer and DJ Snake ft. MO", year:2015, genre:"Dance"},
+  {title:"Closer (Reprise)", artist:"The Chainsmokers ft. Halsey", year:2016, genre:"Dance"},
+  {title:"Something Just Like This", artist:"The Chainsmokers and Coldplay", year:2017, genre:"Dance"},
+  {title:"Selfie", artist:"The Chainsmokers", year:2014, genre:"Dance"},
+  {title:"Wolves (Reprise)", artist:"Selena Gomez and Marshmello", year:2017, genre:"Dance"},
+  {title:"Ocean", artist:"Martin Garrix ft. Khalid", year:2018, genre:"Dance"},
+  {title:"On My Mind (Diplo)", artist:"Diplo", year:2019, genre:"Dance"},
+  {title:"Lonely", artist:"Diplo, Lil Xan and Swae Lee", year:2018, genre:"Dance"},
+  {title:"Where Are U Now (Reprise)", artist:"Skrillex and Diplo ft. Justin Bieber", year:2015, genre:"Dance"},
+  {title:"Summer (Reprise)", artist:"Calvin Harris", year:2014, genre:"Dance"},
+  {title:"This Is What You Came For (Reprise)", artist:"Calvin Harris ft. Rihanna", year:2016, genre:"Dance"},
+  {title:"One Kiss", artist:"Calvin Harris and Dua Lipa", year:2018, genre:"Dance"},
+  {title:"We Found Love (Reprise)", artist:"Rihanna ft. Calvin Harris", year:2011, genre:"Dance"},
+  {title:"Don't You Worry Child (Reprise)", artist:"Swedish House Mafia ft. John Martin", year:2012, genre:"Dance"},
+  {title:"Silence (Marshmello)", artist:"Marshmello ft. Khalid", year:2017, genre:"Dance"},
+  {title:"Alone (Reprise)", artist:"Marshmello", year:2016, genre:"Dance"},
+  {title:"Happier (Reprise)", artist:"Marshmello ft. Bastille", year:2018, genre:"Dance"},
+  {title:"Symphony", artist:"Clean Bandit ft. Zara Larsson", year:2017, genre:"Dance"},
+  {title:"Solo", artist:"Clean Bandit ft. Demi Lovato", year:2018, genre:"Dance"},
+  {title:"Alone (Alan Walker)", artist:"Alan Walker", year:2016, genre:"Dance"},
+  {title:"On My Way", artist:"Alan Walker, Sabrina Carpenter and Farruko", year:2019, genre:"Dance"},
+  {title:"1979 (Reprise)", artist:"Smashing Pumpkins", year:1996, genre:"Alternative"},
+  {title:"Zombie (Full Reprise)", artist:"The Cranberries", year:1994, genre:"Alternative"},
+  {title:"Linger", artist:"The Cranberries", year:1993, genre:"Alternative"},
+  {title:"Ode to My Family", artist:"The Cranberries", year:1994, genre:"Alternative"},
+  {title:"Connection", artist:"Elastica", year:1994, genre:"Alternative"},
+  {title:"Cannonball", artist:"The Breeders", year:1993, genre:"Alternative"},
+  {title:"Longview (Full Reprise)", artist:"Green Day", year:1994, genre:"Alternative"},
+  {title:"Come On Eileen (Cover)", artist:"Save Ferris", year:1997, genre:"Alternative"},
+  {title:"1979 (Full Reprise)", artist:"Smashing Pumpkins", year:1995, genre:"Alternative"},
+  {title:"Learn to Fly (Full Reprise)", artist:"Foo Fighters", year:1999, genre:"Alternative"},
+  {title:"Times Like These (Reprise)", artist:"Foo Fighters", year:2003, genre:"Alternative"},
+  {title:"Drive", artist:"R.E.M.", year:1992, genre:"Alternative"},
+  {title:"What's the Frequency, Kenneth?", artist:"R.E.M.", year:1994, genre:"Alternative"},
+  {title:"Everybody Hurts", artist:"R.E.M.", year:1992, genre:"Alternative"},
+  {title:"Shiny Happy People", artist:"R.E.M.", year:1991, genre:"Alternative"},
+  {title:"Semi-Charmed Life (Reprise)", artist:"Third Eye Blind", year:1997, genre:"Alternative"},
+  {title:"Jumper", artist:"Third Eye Blind", year:1997, genre:"Alternative"},
+  {title:"Wonderwall (Full Reprise)", artist:"Oasis", year:1995, genre:"Alternative"},
+  {title:"Some Might Say", artist:"Oasis", year:1995, genre:"Alternative"},
+  {title:"Stand by Me", artist:"Oasis", year:1997, genre:"Alternative"},
+  {title:"Girl from the North Country", artist:"Oasis", year:1994, genre:"Alternative"},
+  {title:"Wannabe", artist:"Spice Girls", year:1996, genre:"Alternative"},
+  {title:"Alright (Full Reprise)", artist:"Supergrass", year:1995, genre:"Alternative"},
+  {title:"Common People (Reprise)", artist:"Pulp", year:1995, genre:"Alternative"},
+  {title:"Disco 2000", artist:"Pulp", year:1995, genre:"Alternative"},
+  {title:"Girls and Boys (Full Reprise)", artist:"Blur", year:1994, genre:"Alternative"},
+  {title:"Coffee and TV", artist:"Blur", year:1999, genre:"Alternative"},
+  {title:"Champagne Supernova (Reprise)", artist:"Oasis", year:1995, genre:"Alternative"},
+  {title:"The Man Who Sold the World", artist:"Nirvana", year:1994, genre:"Alternative"},
+  {title:"Rape Me", artist:"Nirvana", year:1993, genre:"Alternative"},
+  {title:"Polly", artist:"Nirvana", year:1991, genre:"Alternative"},
+  {title:"Loser (Full Reprise)", artist:"Beck", year:1994, genre:"Alternative"},
+  {title:"E-Pro", artist:"Beck", year:2005, genre:"Alternative"},
+  {title:"Sissyneck", artist:"Beck", year:1996, genre:"Alternative"},
+  {title:"Buddy Holly (Full Reprise)", artist:"Weezer", year:1994, genre:"Alternative"},
+  {title:"Island in the Sun (Full Reprise)", artist:"Weezer", year:2001, genre:"Alternative"},
+  {title:"Say It Ain't So (Full Reprise)", artist:"Weezer", year:1995, genre:"Alternative"},
+  {title:"Beverly Hills", artist:"Weezer", year:2005, genre:"Alternative"},
+  {title:"Pork and Beans", artist:"Weezer", year:2008, genre:"Alternative"},
+  {title:"Interstate Love Song (Full Reprise)", artist:"Stone Temple Pilots", year:1994, genre:"Alternative"},
+  {title:"Big Empty", artist:"Stone Temple Pilots", year:1993, genre:"Alternative"},
+  {title:"Machinehead", artist:"Bush", year:1994, genre:"Alternative"},
+  {title:"Glycerine", artist:"Bush", year:1994, genre:"Alternative"},
+  {title:"Comedown", artist:"Bush", year:1994, genre:"Alternative"},
+  {title:"Iris (Full Reprise)", artist:"Goo Goo Dolls", year:1998, genre:"Alternative"},
+  {title:"Two Princes (Full Reprise)", artist:"Spin Doctors", year:1991, genre:"Alternative"},
+  {title:"What I Got (Full Reprise)", artist:"Sublime", year:1996, genre:"Alternative"},
+  {title:"Santeria (Full Reprise)", artist:"Sublime", year:1996, genre:"Alternative"},
+  {title:"Interlude", artist:"Sublime", year:1996, genre:"Alternative"},
+  {title:"Under the Bridge (Full Reprise)", artist:"Red Hot Chili Peppers", year:1991, genre:"Alternative"},
+  {title:"Snow (Hey Oh)", artist:"Red Hot Chili Peppers", year:2006, genre:"Alternative"},
+  {title:"Dani California", artist:"Red Hot Chili Peppers", year:2006, genre:"Alternative"},
+  {title:"By the Way", artist:"Red Hot Chili Peppers", year:2002, genre:"Alternative"},
+  {title:"Can't Stop", artist:"Red Hot Chili Peppers", year:2002, genre:"Alternative"},
+  {title:"Californication (Full Reprise)", artist:"Red Hot Chili Peppers", year:1999, genre:"Alternative"},
+  {title:"Are You Gonna Go My Way (Full Reprise)", artist:"Lenny Kravitz", year:1993, genre:"Alternative"},
+  {title:"Take Me to Church (Full Reprise)", artist:"Hozier", year:2013, genre:"Alternative"},
+  {title:"Riptide (Full Reprise)", artist:"Vance Joy", year:2013, genre:"Alternative"},
+  {title:"Pumped Up Kicks (Full Reprise)", artist:"Foster the People", year:2010, genre:"Alternative"},
+  {title:"Home", artist:"Edward Sharpe and the Magnetic Zeros", year:2009, genre:"Alternative"},
+  {title:"Little Talks (Full Reprise)", artist:"Of Monsters and Men", year:2011, genre:"Alternative"},
+  {title:"Ho Hey (Full Reprise)", artist:"The Lumineers", year:2012, genre:"Alternative"},
+  {title:"Cleopatra", artist:"The Lumineers", year:2016, genre:"Alternative"},
+  {title:"Shut Up and Dance (Full Reprise)", artist:"Walk the Moon", year:2014, genre:"Alternative"},
+  {title:"Sweater Weather", artist:"The Neighbourhood", year:2012, genre:"Alternative"},
+  {title:"Electric Feel (Full Reprise)", artist:"MGMT", year:2008, genre:"Alternative"},
+  {title:"Kids (Full Reprise)", artist:"MGMT", year:2008, genre:"Alternative"},
+  {title:"Two Weeks (Full Reprise)", artist:"FKA twigs", year:2014, genre:"Alternative"},
+  {title:"Chasing Cars (Full Reprise)", artist:"Snow Patrol", year:2006, genre:"Alternative"},
+  {title:"Somebody Else (Full Reprise)", artist:"The 1975", year:2016, genre:"Alternative"},
+  {title:"Chocolate", artist:"The 1975", year:2013, genre:"Alternative"},
+  {title:"Sex", artist:"The 1975", year:2013, genre:"Alternative"},
+  {title:"The Sound", artist:"The 1975", year:2016, genre:"Alternative"},
+  {title:"Do I Wanna Know? (Full Reprise)", artist:"Arctic Monkeys", year:2013, genre:"Alternative"},
+  {title:"505", artist:"Arctic Monkeys", year:2007, genre:"Alternative"},
+  {title:"I Bet You Look Good on the Dancefloor", artist:"Arctic Monkeys", year:2005, genre:"Alternative"},
+  {title:"Fluorescent Adolescent", artist:"Arctic Monkeys", year:2007, genre:"Alternative"},
+  {title:"Why'd You Only Call Me When You're High?", artist:"Arctic Monkeys", year:2013, genre:"Alternative"},
+  {title:"The Less I Know the Better (Full Reprise)", artist:"Tame Impala", year:2015, genre:"Alternative"},
+  {title:"Kiss of Life", artist:"Sade", year:1993, genre:"Funk/Soul"},
+  {title:"No Ordinary Love (Reprise)", artist:"Sade", year:1992, genre:"Funk/Soul"},
+  {title:"By Your Side", artist:"Sade", year:2000, genre:"Funk/Soul"},
+  {title:"Virtual Insanity", artist:"Jamiroquai", year:1996, genre:"Funk/Soul"},
+  {title:"Cosmic Girl", artist:"Jamiroquai", year:1996, genre:"Funk/Soul"},
+  {title:"Canned Heat", artist:"Jamiroquai", year:1999, genre:"Funk/Soul"},
+  {title:"Alright (Jamiroquai)", artist:"Jamiroquai", year:1997, genre:"Funk/Soul"},
+  {title:"Untitled (How Does It Feel)", artist:"D'Angelo", year:2000, genre:"Funk/Soul"},
+  {title:"Brown Sugar", artist:"D'Angelo", year:1995, genre:"Funk/Soul"},
+  {title:"On & On", artist:"Erykah Badu", year:1997, genre:"Funk/Soul"},
+  {title:"Bag Lady", artist:"Erykah Badu", year:2000, genre:"Funk/Soul"},
+  {title:"Window Seat", artist:"Erykah Badu", year:2010, genre:"Funk/Soul"},
+  {title:"Didn't Cha Know", artist:"Erykah Badu", year:2003, genre:"Funk/Soul"},
+  {title:"Hot Sugar's Cocoon", artist:"Jill Scott", year:2000, genre:"Funk/Soul"},
+  {title:"A Long Walk", artist:"Jill Scott", year:2000, genre:"Funk/Soul"},
+  {title:"Golden", artist:"Jill Scott", year:2000, genre:"Funk/Soul"},
+  {title:"You Don't Know My Name", artist:"Alicia Keys", year:2003, genre:"Funk/Soul"},
+  {title:"Ordinary People", artist:"John Legend", year:2004, genre:"Funk/Soul"},
+  {title:"All of Me", artist:"John Legend", year:2013, genre:"Funk/Soul"},
+  {title:"Green Light", artist:"John Legend ft. Andre 3000", year:2008, genre:"Funk/Soul"},
+  {title:"Glory", artist:"John Legend and Common", year:2014, genre:"Funk/Soul"},
+  {title:"F.U.B.U.", artist:"Solange", year:2016, genre:"Funk/Soul"},
+  {title:"Losing You", artist:"Solange", year:2012, genre:"Funk/Soul"},
+  {title:"Put Your Records On", artist:"Corinne Bailey Rae", year:2006, genre:"Funk/Soul"},
+  {title:"Chasing Pavements (Reprise)", artist:"Adele", year:2008, genre:"Funk/Soul"},
+  {title:"Rehab (Reprise)", artist:"Amy Winehouse", year:2006, genre:"Funk/Soul"},
+  {title:"Back to Black", artist:"Amy Winehouse", year:2006, genre:"Funk/Soul"},
+  {title:"Valerie", artist:"Amy Winehouse", year:2007, genre:"Funk/Soul"},
+  {title:"Malibu", artist:"Anderson .Paak", year:2016, genre:"Funk/Soul"},
+  {title:"Come Down", artist:"Anderson .Paak", year:2016, genre:"Funk/Soul"},
+  {title:"Lockdown", artist:"Anderson .Paak", year:2020, genre:"Funk/Soul"},
+  {title:"Am I Wrong", artist:"Anderson .Paak and Schoolboy Q", year:2015, genre:"Funk/Soul"},
+  {title:"Uptown Funk (Full Reprise)", artist:"Mark Ronson ft. Bruno Mars", year:2014, genre:"Funk/Soul"},
+  {title:"Treasure", artist:"Bruno Mars", year:2012, genre:"Funk/Soul"},
+  {title:"Finesse (Full Reprise)", artist:"Bruno Mars ft. Cardi B", year:2018, genre:"Funk/Soul"},
+  {title:"Blurred Lines (Full Reprise)", artist:"Robin Thicke ft. Pharrell Williams and T.I.", year:2013, genre:"Funk/Soul"},
+  {title:"Get Lucky (Full Reprise)", artist:"Daft Punk ft. Pharrell Williams and Nile Rodgers", year:2013, genre:"Funk/Soul"},
+  {title:"Marvins Room", artist:"Drake", year:2011, genre:"Funk/Soul"},
+  {title:"Adorable", artist:"Kali Uchis", year:2018, genre:"Funk/Soul"},
+  {title:"Telepatia", artist:"Kali Uchis", year:2020, genre:"Funk/Soul"},
+  {title:"After the Storm", artist:"Kali Uchis ft. Tyler, the Creator and Bootsy Collins", year:2018, genre:"Funk/Soul"},
+  {title:"EARFQUAKE", artist:"Tyler, the Creator", year:2019, genre:"Funk/Soul"},
+  {title:"See You Again", artist:"Tyler, the Creator ft. Kali Uchis", year:2017, genre:"Funk/Soul"},
+  {title:"Best Part (Full Reprise)", artist:"Daniel Caesar ft. H.E.R.", year:2017, genre:"Funk/Soul"},
+  {title:"Get You (Full Reprise)", artist:"Daniel Caesar ft. Kali Uchis", year:2017, genre:"Funk/Soul"},
+  {title:"Location (Full Reprise)", artist:"Khalid", year:2016, genre:"Funk/Soul"},
+  {title:"Redbone (Full Reprise)", artist:"Childish Gambino", year:2016, genre:"Funk/Soul"},
+  {title:"Feels Like Summer", artist:"Childish Gambino", year:2018, genre:"Funk/Soul"},
+  {title:"3005", artist:"Childish Gambino", year:2013, genre:"Funk/Soul"},
+  {title:"Sweet Life", artist:"Frank Ocean", year:2012, genre:"Funk/Soul"},
+  {title:"Super Rich Kids", artist:"Frank Ocean ft. Earl Sweatshirt", year:2012, genre:"Funk/Soul"},
+  {title:"Godspeed", artist:"Frank Ocean", year:2016, genre:"Funk/Soul"},
+  {title:"Abracadabra", artist:"Lady Gaga", year:2025, genre:"Pop"},
+  {title:"Ordinary", artist:"Alex Warren", year:2025, genre:"Pop"},
+  {title:"Manchild", artist:"Sabrina Carpenter", year:2025, genre:"Pop"},
+  {title:"Taste", artist:"Sabrina Carpenter", year:2025, genre:"Pop"},
+  {title:"Sports Car", artist:"Tate McRae", year:2025, genre:"Pop"},
+  {title:"It's ok I'm ok", artist:"Tate McRae", year:2025, genre:"Pop"},
+  {title:"Just Keep Watching", artist:"Ariana Grande", year:2025, genre:"Pop"},
+  {title:"Messy", artist:"Lola Young", year:2025, genre:"Pop"},
+  {title:"Timeless", artist:"The Weeknd ft. Playboi Carti", year:2025, genre:"Pop"},
+  {title:"Sao Paulo", artist:"The Weeknd ft. Anitta", year:2025, genre:"Pop"},
+  {title:"Undressed", artist:"sombr", year:2025, genre:"Alternative"},
+  {title:"SOLE", artist:"Turnstile", year:2025, genre:"Alternative"},
+  {title:"LOOK OUT FOR ME", artist:"Turnstile", year:2025, genre:"Alternative"},
+  {title:"Anxiety", artist:"Doechii", year:2025, genre:"Hip-Hop"},
+  {title:"Nokia", artist:"Drake", year:2025, genre:"Hip-Hop"},
+  {title:"Which One", artist:"Drake ft. Central Cee", year:2025, genre:"Hip-Hop"},
+  {title:"Thrift Shop", artist:"Macklemore and Ryan Lewis ft. Wanz", year:2012, genre:"Hip-Hop"},
+  {title:"Can't Hold Us", artist:"Macklemore and Ryan Lewis ft. Ray Dalton", year:2013, genre:"Hip-Hop"},
+  {title:"Gangnam Style", artist:"PSY", year:2012, genre:"Hip-Hop"},
+  {title:"CoCo", artist:"O.T. Genasis", year:2014, genre:"Hip-Hop"},
+  {title:"No Type", artist:"Rae Sremmurd", year:2014, genre:"Hip-Hop"},
+  {title:"Look at Me!", artist:"XXXTENTACION", year:2017, genre:"Hip-Hop"},
+  {title:"Mo Bamba", artist:"Sheck Wes", year:2018, genre:"Hip-Hop"},
+  {title:"No Limit", artist:"G-Eazy ft. A$AP Rocky and Cardi B", year:2017, genre:"Hip-Hop"},
+  {title:"Watch Me (Whip/Nae Nae)", artist:"Silento", year:2015, genre:"Hip-Hop"},
+  {title:"My Type", artist:"Saweetie", year:2019, genre:"Hip-Hop"},
+  {title:"Industry Baby", artist:"Lil Nas X and Jack Harlow", year:2021, genre:"Hip-Hop"},
+  {title:"Chop Suey! (Reprise)", artist:"System of a Down", year:2001, genre:"Rock"},
+  {title:"Spiders", artist:"System of a Down", year:2005, genre:"Rock"},
+  {title:"Beautiful Disaster", artist:"311", year:1997, genre:"Rock"},
+  {title:"Amber", artist:"311", year:1999, genre:"Rock"},
+  {title:"Say It Ain't So (Reprise)", artist:"Weezer", year:1995, genre:"Rock"},
+  {title:"My Own Worst Enemy", artist:"Lit", year:1999, genre:"Rock"},
+  {title:"All the Small Things (Reprise)", artist:"blink-182", year:1999, genre:"Rock"},
+  {title:"First Date", artist:"blink-182", year:2001, genre:"Rock"},
+  {title:"I Miss You", artist:"blink-182", year:2003, genre:"Rock"},
+  {title:"Feeling This", artist:"blink-182", year:2003, genre:"Rock"},
+  {title:"Basket Case (Third Reprise)", artist:"Green Day", year:1994, genre:"Rock"},
+  {title:"American Idiot (Reprise)", artist:"Green Day", year:2004, genre:"Rock"},
+  {title:"Jesus of Suburbia", artist:"Green Day", year:2004, genre:"Rock"},
+  {title:"Longview (Third Reprise)", artist:"Green Day", year:1994, genre:"Rock"},
+  {title:"Bat Country", artist:"Avenged Sevenfold", year:2005, genre:"Rock"},
+  {title:"Hail to the King", artist:"Avenged Sevenfold", year:2013, genre:"Rock"},
+  {title:"Duality", artist:"Slipknot", year:2004, genre:"Rock"},
+  {title:"Psychosocial", artist:"Slipknot", year:2008, genre:"Rock"},
+  {title:"Wait and Bleed", artist:"Slipknot", year:1999, genre:"Rock"},
+  {title:"Before I Forget", artist:"Slipknot", year:2004, genre:"Rock"},
+  {title:"Cochise", artist:"Audioslave", year:2002, genre:"Rock"},
+  {title:"Like a Stone", artist:"Audioslave", year:2003, genre:"Rock"},
+  {title:"Show Me How to Live", artist:"Audioslave", year:2002, genre:"Rock"},
+  {title:"Be Yourself", artist:"Audioslave", year:2005, genre:"Rock"},
+  {title:"Outshined", artist:"Soundgarden", year:1991, genre:"Rock"},
+  {title:"Spoonman", artist:"Soundgarden", year:1994, genre:"Rock"},
+  {title:"Rusty Cage", artist:"Soundgarden", year:1991, genre:"Rock"},
+  {title:"Man in the Box (Reprise)", artist:"Alice in Chains", year:1990, genre:"Rock"},
+  {title:"Down in a Hole", artist:"Alice in Chains", year:1992, genre:"Rock"},
+  {title:"Them Bones", artist:"Alice in Chains", year:1992, genre:"Rock"},
+  {title:"Nutshell", artist:"Alice in Chains", year:1994, genre:"Rock"},
+  {title:"Even Flow (Reprise)", artist:"Pearl Jam", year:1991, genre:"Rock"},
+  {title:"Black", artist:"Pearl Jam", year:1991, genre:"Rock"},
+  {title:"Given to Fly", artist:"Pearl Jam", year:1998, genre:"Rock"},
+  {title:"Do the Evolution", artist:"Pearl Jam", year:1998, genre:"Rock"},
+  {title:"Last Resort", artist:"Papa Roach", year:2000, genre:"Rock"},
+  {title:"Scars", artist:"Papa Roach", year:2003, genre:"Rock"},
+  {title:"Break Stuff", artist:"Limp Bizkit", year:2000, genre:"Rock"},
+  {title:"Rollin'", artist:"Limp Bizkit", year:2000, genre:"Rock"},
+  {title:"My Way", artist:"Limp Bizkit", year:2001, genre:"Rock"},
+  {title:"Take a Look Around", artist:"Limp Bizkit", year:2000, genre:"Rock"},
+  {title:"In the End (Full Reprise)", artist:"Linkin Park", year:2000, genre:"Rock"},
+  {title:"Points of Authority", artist:"Linkin Park", year:2000, genre:"Rock"},
+  {title:"Papercut", artist:"Linkin Park", year:2000, genre:"Rock"},
+  {title:"Given Up", artist:"Linkin Park", year:2008, genre:"Rock"},
+  {title:"New Divide", artist:"Linkin Park", year:2009, genre:"Rock"},
+  {title:"Burn It Down", artist:"Linkin Park", year:2012, genre:"Rock"},
+  {title:"The Reckoning", artist:"disturbed", year:2008, genre:"Rock"},
+  {title:"Land of Confusion", artist:"Disturbed", year:2005, genre:"Rock"},
+  {title:"Stricken", artist:"Disturbed", year:2005, genre:"Rock"},
+ 
 ];
 const DECK_MIN_YEAR = Math.min(...MASTER_DECK.map(s=>s.year));
 const DECK_MAX_YEAR = Math.max(...MASTER_DECK.map(s=>s.year));
-
+ 
 let players = [];
 const PLAYER_COLORS = ["#c9683f","#3f7fc9","#a4453a","#7d5ba6","#2f8f70","#c9a63f","#c94f8a","#4f8fc9"];
 function playerColor(i){ return PLAYER_COLORS[i % PLAYER_COLORS.length]; }
 let deck = [];
 let currentIndex = 0;
 let currentSong = null;
-let currentPlayerIdx = 0;
 let clipTimer = null;
 let progressTimer = null;
-let freeForAll = false;
-let pendingPoints = 0;
+let titleWinner = null;
+let artistWinner = null;
 const CLIP_SECONDS = 20;
-
+ 
 const el = id => document.getElementById(id);
 const screens = {setup:el('screen-setup'), game:el('screen-game'), end:el('screen-end')};
 const audio = el('audio');
-
+ 
 function showScreen(name){
   Object.values(screens).forEach(s=>s.classList.add('hidden'));
   screens[name].classList.remove('hidden');
 }
-
+ 
 // ---------- Setup screen ----------
 function renderPlayerRows(){
   const list = el('player-list');
@@ -1728,14 +1605,14 @@ el('btn-add-player').addEventListener('click', ()=>{
   renderPlayerRows();
   validateStart();
 });
-
+ 
 // ---------- Filters ----------
 let selectedGenres = new Set(GENRES); // all on by default
 el('year-min').value = DECK_MIN_YEAR;
 el('year-max').value = DECK_MAX_YEAR;
 el('year-min').min = DECK_MIN_YEAR; el('year-min').max = DECK_MAX_YEAR;
 el('year-max').min = DECK_MIN_YEAR; el('year-max').max = DECK_MAX_YEAR;
-
+ 
 function renderGenreChips(){
   const grid = el('genre-grid');
   grid.innerHTML = '';
@@ -1754,7 +1631,7 @@ function renderGenreChips(){
   });
 }
 renderGenreChips();
-
+ 
 function shuffleDeck(arr){
   const a = [...arr];
   for(let i = a.length - 1; i > 0; i--){
@@ -1763,7 +1640,7 @@ function shuffleDeck(arr){
   }
   return a;
 }
-
+ 
 function getFilteredDeck(){
   let lo = parseInt(el('year-min').value, 10);
   let hi = parseInt(el('year-max').value, 10);
@@ -1772,7 +1649,7 @@ function getFilteredDeck(){
   if(lo > hi){ [lo, hi] = [hi, lo]; }
   return MASTER_DECK.filter(s => s.year >= lo && s.year <= hi && selectedGenres.has(s.genre));
 }
-
+ 
 function updateFilterNote(){
   const n = getFilteredDeck().length;
   el('filter-note').textContent = n === 0
@@ -1782,33 +1659,28 @@ function updateFilterNote(){
 }
 el('year-min').addEventListener('input', updateFilterNote);
 el('year-max').addEventListener('input', updateFilterNote);
-
+ 
 players = ['',''];
 renderPlayerRows();
 renderGenreChips();
 updateFilterNote();
-
+ 
 el('btn-start').addEventListener('click', ()=>{
   players = players.map(p=>p.trim()).filter(Boolean);
   deck = shuffleDeck(getFilteredDeck());
   currentIndex = 0;
-  currentPlayerIdx = 0;
   scores = Object.fromEntries(players.map(p=>[p,0]));
-  freeForAll = el('free-for-all').checked;
   showScreen('game');
-  startTurn();
+  resetRound();
 });
-
+ 
 // ---------- Game screen ----------
 let scores = {};
-
-function startTurn(){
-  el('turn-name').textContent = players[currentPlayerIdx];
+ 
+function resetRound(){
   el('status-line').textContent = 'Tap to drop the needle';
   el('reveal').classList.add('hidden');
-  el('judge-row').classList.add('hidden');
-  el('judge-label').classList.add('hidden');
-  el('steal-picker').classList.add('hidden');
+  el('award-section').classList.add('hidden');
   el('btn-next').classList.add('hidden');
   el('btn-play').classList.remove('hidden');
   el('btn-play').disabled = false;
@@ -1821,28 +1693,22 @@ function startTurn(){
   renderScoreboard();
   el('deck-count').textContent = `${deck.length - currentIndex} songs left in the crate`;
 }
-
+ 
 function renderScoreboard(){
   const board = el('scoreboard');
   board.innerHTML = '';
   players.forEach((p, i)=>{
     const color = playerColor(i);
-    const isActive = i === currentPlayerIdx;
     const chip = document.createElement('div');
-    chip.className = 'score-chip' + (isActive ? ' active' : '');
+    chip.className = 'score-chip';
     chip.style.borderColor = color;
-    if(isActive){
-      chip.style.background = color;
-      chip.style.color = '#fbf8f2';
-    } else {
-      chip.style.background = 'var(--surface)';
-      chip.style.color = color;
-    }
+    chip.style.background = 'var(--surface)';
+    chip.style.color = color;
     chip.innerHTML = `${p} · <b style="color:inherit">${scores[p]}</b>`;
     board.appendChild(chip);
   });
 }
-
+ 
 async function fetchWithTimeout(url, ms){
   const controller = new AbortController();
   const id = setTimeout(()=>controller.abort(), ms);
@@ -1853,28 +1719,18 @@ async function fetchWithTimeout(url, ms){
     clearTimeout(id);
   }
 }
-
+ 
 async function fetchPreview(song){
   const term = encodeURIComponent(`${song.title} ${song.artist}`);
-  let country = 'us';
-  if(song.genre === 'Polish') country = 'pl';
-  if(song.genre === 'Hungarian') country = 'hu';
-  const url = `https://itunes.apple.com/search?term=${term}&entity=song&limit=5&country=${country}`;
+  const url = `https://itunes.apple.com/search?term=${term}&entity=song&limit=5&country=us`;
   const res = await fetchWithTimeout(url, 6000);
   const data = await res.json();
-  let hit = (data.results||[]).find(r=>r.previewUrl);
-  // fall back to the US storefront if the local one has no hit
-  if(!hit && country !== 'us'){
-    const fallbackUrl = `https://itunes.apple.com/search?term=${term}&entity=song&limit=5&country=us`;
-    const res2 = await fetchWithTimeout(fallbackUrl, 6000);
-    const data2 = await res2.json();
-    hit = (data2.results||[]).find(r=>r.previewUrl);
-  }
+  const hit = (data.results||[]).find(r=>r.previewUrl);
   return hit ? hit.previewUrl : null;
 }
-
+ 
 let lastStartTime = 0;
-
+ 
 function beginPlayback(){
   audio.currentTime = lastStartTime;
   audio.play();
@@ -1886,11 +1742,9 @@ function beginPlayback(){
   el('btn-stop-reveal').classList.remove('hidden');
   el('btn-replay').classList.remove('hidden');
   el('reveal').classList.add('hidden');
-  el('judge-row').classList.add('hidden');
-  el('judge-label').classList.add('hidden');
-  el('steal-picker').classList.add('hidden');
+  el('award-section').classList.add('hidden');
   el('btn-next').classList.add('hidden');
-
+ 
   clearTimeout(clipTimer);
   clearInterval(progressTimer);
   let elapsed = 0;
@@ -1899,12 +1753,12 @@ function beginPlayback(){
     elapsed += 0.1;
     el('progress-fill').style.width = `${Math.min(100, (elapsed/CLIP_SECONDS)*100)}%`;
   }, 100);
-
+ 
   clipTimer = setTimeout(()=>{
     stopClipOnly();
   }, CLIP_SECONDS*1000);
 }
-
+ 
 async function dropNeedle(){
   if(currentIndex >= deck.length){
     endGame();
@@ -1912,7 +1766,7 @@ async function dropNeedle(){
   }
   el('btn-play').disabled = true;
   el('status-line').textContent = 'Cueing up…';
-
+ 
   let previewUrl = null;
   let tries = 0;
   let song = null;
@@ -1945,7 +1799,9 @@ async function dropNeedle(){
   }
   currentSong = song;
   currentIndex++;
-
+  titleWinner = null;
+  artistWinner = null;
+ 
   audio.src = previewUrl;
   audio.currentTime = 0;
   lastStartTime = 0;
@@ -1955,10 +1811,10 @@ async function dropNeedle(){
     const maxStart = Math.max(0, audio.duration - CLIP_SECONDS - 1);
     lastStartTime = Math.random() * maxStart;
   }catch(e){}
-
+ 
   beginPlayback();
 }
-
+ 
 el('btn-play').addEventListener('click', dropNeedle);
 el('vinyl-wrap').addEventListener('click', ()=>{
   if(!el('btn-play').classList.contains('hidden') && !el('btn-play').disabled){
@@ -1966,7 +1822,7 @@ el('vinyl-wrap').addEventListener('click', ()=>{
   }
 });
 el('btn-replay').addEventListener('click', beginPlayback);
-
+ 
 function stopClipOnly(){
   clearTimeout(clipTimer);
   clearInterval(progressTimer);
@@ -1978,7 +1834,7 @@ function stopClipOnly(){
   el('btn-stop-reveal').classList.add('hidden');
   el('btn-show-answer').classList.remove('hidden');
 }
-
+ 
 function revealAnswer(){
   clearTimeout(clipTimer);
   clearInterval(progressTimer);
@@ -1987,87 +1843,81 @@ function revealAnswer(){
   el('tonearm').classList.remove('down');
   el('status-line').textContent = 'Reveal!';
   el('progress-fill').style.width = '100%';
-
+ 
   el('reveal-song').textContent = currentSong.title;
   el('reveal-artist').textContent = currentSong.artist;
   el('reveal-year').textContent = currentSong.year;
   el('reveal').classList.remove('hidden');
-  el('judge-row').classList.remove('hidden');
-  el('judge-label').classList.remove('hidden');
   el('btn-play').classList.add('hidden');
   el('btn-stop-reveal').classList.add('hidden');
   el('btn-show-answer').classList.add('hidden');
   el('btn-replay').classList.add('hidden');
+ 
+  renderAwardGrids();
+  el('award-section').classList.remove('hidden');
+  el('btn-next').classList.remove('hidden');
 }
-
+ 
 el('btn-stop-reveal').addEventListener('click', revealAnswer);
 el('btn-show-answer').addEventListener('click', revealAnswer);
-
-el('btn-both').addEventListener('click', ()=>{
-  if(freeForAll){
-    pendingPoints = 2;
-    showStealPicker();
-  } else {
-    scores[players[currentPlayerIdx]] += 2;
-    finishJudging();
-  }
-});
-el('btn-partial').addEventListener('click', ()=>{
-  if(freeForAll){
-    pendingPoints = 1;
-    showStealPicker();
-  } else {
-    scores[players[currentPlayerIdx]] += 1;
-    finishJudging();
-  }
-});
-el('btn-none').addEventListener('click', finishJudging);
-
-function showStealPicker(){
-  el('judge-row').classList.add('hidden');
-  const grid = el('steal-grid');
+ 
+function renderAwardGrids(){
+  renderAwardGrid('award-title-grid', 'title');
+  renderAwardGrid('award-artist-grid', 'artist');
+}
+ 
+function getWinner(kind){ return kind === 'title' ? titleWinner : artistWinner; }
+ 
+function renderAwardGrid(containerId, kind){
+  const grid = el(containerId);
   grid.innerHTML = '';
+  const winner = getWinner(kind);
   players.forEach((p, i)=>{
     const color = playerColor(i);
     const chip = document.createElement('button');
     chip.type = 'button';
-    chip.className = 'steal-chip';
+    const isSelected = winner === p;
+    chip.className = 'award-chip' + (isSelected ? ' selected' : '');
     chip.style.borderColor = color;
-    chip.style.color = color;
+    if(isSelected){
+      chip.style.background = color;
+      chip.style.color = '#fbf8f2';
+    } else {
+      chip.style.background = 'transparent';
+      chip.style.color = color;
+    }
     chip.textContent = p;
-    chip.addEventListener('click', ()=>{
-      scores[p] += pendingPoints;
-      el('steal-picker').classList.add('hidden');
-      finishJudging();
-    });
+    chip.addEventListener('click', ()=> selectAward(kind, p));
     grid.appendChild(chip);
   });
-  el('steal-picker').classList.remove('hidden');
+  const nobody = document.createElement('button');
+  nobody.type = 'button';
+  nobody.className = 'award-chip nobody' + (winner === null ? ' selected' : '');
+  nobody.textContent = 'Nobody';
+  nobody.addEventListener('click', ()=> selectAward(kind, null));
+  grid.appendChild(nobody);
 }
-
-function finishJudging(){
-  el('judge-row').classList.add('hidden');
-  el('judge-label').classList.add('hidden');
-  el('steal-picker').classList.add('hidden');
-  el('btn-replay').classList.add('hidden');
-  const nextIdx = (currentPlayerIdx + 1) % players.length;
-  el('btn-next').textContent = `Next Player (${players[nextIdx]})`;
-  el('btn-next').classList.remove('hidden');
+ 
+function selectAward(kind, player){
+  const prev = getWinner(kind);
+  if(prev !== null && scores[prev] !== undefined) scores[prev] -= 1;
+  if(player !== null) scores[player] = (scores[player] || 0) + 1;
+  if(kind === 'title') titleWinner = player; else artistWinner = player;
+  renderAwardGrids();
   renderScoreboard();
 }
-
+ 
 el('btn-next').addEventListener('click', ()=>{
-  currentPlayerIdx = (currentPlayerIdx+1) % players.length;
   if(currentIndex >= deck.length){
     endGame();
   } else {
-    startTurn();
+    resetRound();
     dropNeedle();
   }
 });
-
+ 
 el('btn-end').addEventListener('click', endGame);
-
+ 
 function endGame(){
   clearTimeout(clipTimer);
   clearInterval(progressTimer);
@@ -2084,7 +1934,7 @@ function endGame(){
   });
   showScreen('end');
 }
-
+ 
 el('btn-restart').addEventListener('click', ()=>{
   players = ['',''];
   renderPlayerRows();
